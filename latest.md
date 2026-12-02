@@ -1,198 +1,203 @@
-# AI News Curator - Monday, 30 November 2026
+# AI News Curator - Wednesday, 02 December 2026
 
-*35 stories from the last 24 hours. Generated 2026-11-30 20:11 UTC.*
+*35 stories from the last 24 hours. Generated 2026-12-02 04:21 UTC.*
 
 ## Labs & Releases
 
-### [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)
-`Google AI` · 30 Nov 15:00 UTC · score 6.251
+### [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)
+`NVIDIA` · 02 Dec 01:19 UTC · score 6.221
 
-Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.
+The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually \[…\]
 
-### [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
-`OpenAI` · 30 Nov 08:00 UTC · score 6.076
+### [NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+`NVIDIA` · 01 Dec 22:12 UTC · score 6.133
 
-Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in \[…\]
 
-### [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)
-`Hugging Face` · 30 Nov 13:56 UTC · score 5.518
+### [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
+`OpenAI` · 01 Dec 16:30 UTC · score 6.118
 
-### [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro)
-`Hugging Face` · 30 Nov 16:17 UTC · score 5.513
+OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
 
-### [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
-`Hugging Face` · 30 Nov 15:10 UTC · score 5.372
+### [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)
+`Google DeepMind` · 01 Dec 17:01 UTC · score 5.585
 
-### [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland)
-`Hugging Face` · 30 Nov 11:16 UTC · score 5.186
+### [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
+`Google DeepMind` · 01 Dec 16:58 UTC · score 5.578
 
-### [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future)
-`OpenAI` · 30 Nov 00:00 UTC · score 5.076
+New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
 
-OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
+### [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)
+`NVIDIA` · 01 Dec 18:00 UTC · score 5.307
+
+Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and \[…\]
+
+### [NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/)
+`NVIDIA` · 01 Dec 23:13 UTC · score 5.06
+
+“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and \[…\]
+
+### [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/)
+`NVIDIA` · 01 Dec 22:23 UTC · score 4.956
+
+Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” \[…\]
+
+### [NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)
+`NVIDIA` · 01 Dec 10:00 UTC · score 4.908
+
+Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets \[…\]
 
 ## Industry & Press
 
-### [Apple’s improving Siri AI responses through licensing deals with several news publishers](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc)
-`The Verge AI` · 30 Nov 15:15 UTC · score 6.684
+### [SpaceX is planning to launch $19 billion of chips into space every year](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)
+`TechCrunch AI` · 01 Dec 21:31 UTC · score 6.046
 
-Following companies like Meta, Anthropic, and OpenAI, today Apple also announced "commercial partnerships" with several news publishers with the goal of expanding Siri AI's ability to respond with "accurate, up-to-date information from the web." Through these new agreements, Siri AI responses can include "past and real-time reporting" licensed from news publications around the world that \[…\]
+SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.
 
-### [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
-`MIT Technology Review AI` · 30 Nov 16:40 UTC · score 6.461
+### [There’s a lot of open-source robotics data all of a sudden](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/)
+`TechCrunch AI` · 01 Dec 20:50 UTC · score 5.96
 
-MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…
+One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.
 
-### [Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)
-`The Verge AI` · 30 Nov 13:14 UTC · score 6.432
+### [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
+`TechCrunch AI` · 01 Dec 17:45 UTC · score 5.875
 
-Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, \[…\]
+AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.
 
-### [Anthropic’s CEO is still calling for someone to put the brakes on AI](https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown)
-`The Verge AI` · 30 Nov 15:10 UTC · score 6.372
+### [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
+`TechCrunch AI` · 01 Dec 18:59 UTC · score 5.73
 
-Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a "speed limit" on using AI to develop next-gen models. \[…\]
+New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.
 
-### [Now Jensen Huang says Nvidia will get tough on AI export controls](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance)
-`The Verge AI` · 30 Nov 15:03 UTC · score 6.358
+### [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
+`TechCrunch AI` · 01 Dec 23:45 UTC · score 5.727
 
-Nvidia CEO Jensen Huang has announced plans for the company to "enhance" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The \[…\]
+Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.
 
-### [OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)
-`TechCrunch AI` · 30 Nov 20:09 UTC · score 6.296
+### [You can now use Claude by talking to your Apple Watch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/)
+`TechCrunch AI` · 01 Dec 23:25 UTC · score 5.684
 
-OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.
+A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.
 
-### [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)
-`The Verge AI` · 30 Nov 19:14 UTC · score 6.281
+### [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)
+`The Verge AI` · 01 Dec 21:07 UTC · score 5.497
 
-Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with "threats and coercion," and using unfair \[…\]
+For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the \[…\]
 
-### [Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)
-`TechCrunch AI` · 30 Nov 13:47 UTC · score 6.101
+### [Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/)
+`TechCrunch AI` · 01 Dec 21:21 UTC · score 5.426
 
-AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.
+Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.
 
-### [Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)
-`TechCrunch AI` · 30 Nov 15:59 UTC · score 6.076
+### [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date)
+`The Verge AI` · 01 Dec 17:34 UTC · score 5.352
 
-Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.
+Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea \[…\]
 
-### [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
-`MIT Technology Review AI` · 30 Nov 18:19 UTC · score 6.066
+### [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
+`The Verge AI` · 01 Dec 22:15 UTC · score 5.338
 
-This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…
+Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the "Search Services History" option to block AI \[…\]
 
-### [Anthropic delays AI model training to address safety, "self improvement" concerns](https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/)
-`Ars Technica AI` · 30 Nov 17:22 UTC · score 6.047
+### [Nvidia reveals AI servers designed for SpaceX satellites that will launch next year](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space)
+`The Verge AI` · 01 Dec 14:55 UTC · score 5.322
 
-And a new 14-day waiting period is meant to impose a "speed limit" on AI "self-improvement."
+Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, \[…\]
 
-### [Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)
-`TechCrunch AI` · 30 Nov 15:45 UTC · score 6.046
+### [Meta’s Muse Charm is officially on sale](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/)
+`TechCrunch AI` · 01 Dec 20:11 UTC · score 5.279
 
-Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.
+The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.
 
-### [Greater Zurich: A frontier lab for physical AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/)
-`MIT Technology Review AI` · 30 Nov 13:00 UTC · score 6.001
+### [Google reportedly plans to ‘fundamentally shift’ Search with AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
+`The Verge AI` · 01 Dec 20:45 UTC · score 5.15
 
-Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…
+Google plans to turn Search into a "personal knowledge agent" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to "fundamentally shift the perception of Google Search \[…\]
 
-### [New AI-driven chemistry discovery points the way to ‘alien science’](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)
-`TechCrunch AI` · 30 Nov 17:00 UTC · score 5.901
+### [FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome](https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/)
+`TechCrunch AI` · 01 Dec 14:00 UTC · score 5.106
 
-Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.
+The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.
 
-### [Google backtracks on controversial AI training policy](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)
-`TechCrunch AI` · 30 Nov 16:44 UTC · score 5.869
+### [Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race](https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/)
+`Wired AI` · 01 Dec 20:42 UTC · score 5.045
 
-The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.
+The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.
 
-### [Nvidia tightens chip controls with new hires and tracking requirements](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)
-`TechCrunch AI` · 30 Nov 16:15 UTC · score 5.809
+### [SpaceX wants to power Starmind data center by skirting major source air pollution regulations](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/)
+`TechCrunch AI` · 01 Dec 20:16 UTC · score 4.99
 
-"We look forward to working with Congress and the Administration to combat smuggling and diversion," the company said.
+SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.
 
-### [OpenAI says Apple is trying to crush its hardware ambitions](https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/)
-`Ars Technica AI` · 30 Nov 14:40 UTC · score 5.71
+### [Forget the hyperbole. Here's what Anthropic's encryption paper really means.](https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
+`Ars Technica AI` · 01 Dec 19:17 UTC · score 4.967
 
-The former AI partners are trading accusations as they prepare to compete in hardware.
+New algorithm is wildly impractical. Here's why it matters anyway.
 
-### [Apple strikes deals with news publishers to make Siri AI more useful](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/)
-`TechCrunch AI` · 30 Nov 15:05 UTC · score 5.664
+### [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
+`MIT Technology Review AI` · 01 Dec 10:25 UTC · score 4.959
 
-As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.
+Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…
 
-### [This startup uses AI to predict building and bridge collapses from space](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/)
-`TechCrunch AI` · 30 Nov 14:23 UTC · score 5.574
+### [Huang defends China chip strategy, denies national security violations](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/)
+`TechCrunch AI` · 01 Dec 15:10 UTC · score 4.953
 
-Caelus Space uses AI and satellite images to detect tiny structural shifts.
+Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.
 
-### [Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/)
-`Wired AI` · 30 Nov 18:02 UTC · score 5.431
+### [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)
+`MIT Technology Review AI` · 01 Dec 15:00 UTC · score 4.931
 
-Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.
+For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently…
 
-### [Next-gen CPU startup Nuvacore hits $2.2B valuation](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/)
-`TechCrunch AI` · 30 Nov 14:11 UTC · score 5.251
+### [US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/)
+`TechCrunch AI` · 01 Dec 17:15 UTC · score 4.914
 
-The eight-month-old startup raised a $200 million Series A led by Coatue.
+Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.
 
-### [AI learns from us. How can we learn from AI?](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/)
-`MIT Technology Review AI` · 30 Nov 10:00 UTC · score 5.026
+### [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)
+`MIT Technology Review AI` · 01 Dec 12:00 UTC · score 4.856
 
-“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…
+Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…
 
-### [‘Like Being Friends With Your Drug Dealer’: Inside AA for AI](https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/)
-`Wired AI` · 30 Nov 07:00 UTC · score 4.651
+### [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)
+`TechCrunch AI` · 01 Dec 16:01 UTC · score 4.759
 
-Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?
+Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.
 
-### [An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of](https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/)
-`Wired AI` · 30 Nov 08:00 UTC · score 4.476
+### [Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/)
+`Wired AI` · 01 Dec 17:35 UTC · score 4.654
 
-Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.
+Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.
 
-## Research
+### [Valve cancels indie game showcase amid a deluge of AI slop](https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop)
+`The Verge AI` · 01 Dec 11:48 UTC · score 4.632
 
-### [Forgotten, or just hidden? Stress testing how AI models unlearn](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)
-`Microsoft Research` · 30 Nov 17:00 UTC · score 4.903
-
-When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post…
+Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a "substantial increase in games and related content". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure \[…\]
 
 ## Community
 
-### [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
-`Hacker News (AI, 100+ pts)` · 30 Nov 15:41 UTC · score 5.338
+### [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/)
+`Simon Willison` · 01 Dec 21:53 UTC · score 4.892
 
-See also https://www.theguardian.com/technology/2026/nov/30/anthropic... https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50701252 Points: 200 # Comments: 319
-
-### [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/)
-`Hacker News (AI, 100+ pts)` · 30 Nov 13:00 UTC · score 5.302
-
-Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 416 # Comments: 141
-
-### [AI is now smarter than me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
-`Hacker News (AI, 100+ pts)` · 30 Nov 12:56 UTC · score 4.994
-
-Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 149 # Comments: 139
+ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now "recommend it for production use". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the…
 
 ---
 
 <details><summary>Feeds that did not respond</summary>
 
+- **Hacker News (AI, 100+ pts)** - HTTP 502
 - **Import AI** - HTTP 403
 - **VentureBeat AI** - HTTP 429
-- **arXiv cs.AI** - no entries
 - **arXiv cs.CL** - no entries
 - **arXiv cs.LG** - no entries
 - **r/LocalLLaMA** - HTTP 429
 - **r/MachineLearning** - HTTP 429
 - **r/artificial** - HTTP 429
-- ⚠️ VentureBeat AI has been unreachable for 85 days
-- ⚠️ r/artificial has been unreachable for 16 days
-- ⚠️ r/MachineLearning has been unreachable for 13 days
-- ⚠️ r/LocalLLaMA has been unreachable for 12 days
-- ⚠️ arXiv cs.LG has been unreachable for 3 days
+- ⚠️ VentureBeat AI has been unreachable for 86 days
+- ⚠️ r/artificial has been unreachable for 17 days
+- ⚠️ r/MachineLearning has been unreachable for 14 days
+- ⚠️ r/LocalLLaMA has been unreachable for 13 days
+- ⚠️ arXiv cs.LG has been unreachable for 4 days
+- ⚠️ arXiv cs.CL has been unreachable for 3 days
 
 </details>
