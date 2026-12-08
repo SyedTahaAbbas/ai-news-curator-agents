@@ -1,0 +1,716 @@
+[
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T18:00:00+00:00",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "score": 6.714,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.814,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "source": "Google AI",
+    "category": "Labs & Releases",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "score": 6.589,
+    "matched": [
+      "gemini"
+    ],
+    "feed_id": "google-ai",
+    "breakdown": {
+      "feed_weight": 3.6,
+      "recency": 2.689,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "source": "MIT Technology Review AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company\u2014a spinout from Niantic, which created the hugely popular mobile game Pok\u00e9mon Go\u2014says the model will help machines navigate the real world. Today\u2019s frontier models\u2026",
+    "score": 6.589,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "mit-technology-review-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.689,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Quoting Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+    "source": "Simon Willison",
+    "category": "Community",
+    "published": "2026-12-08T19:17:25+00:00",
+    "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. \u2014 Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+    "score": 6.576,
+    "matched": [
+      "ai",
+      "claude",
+      "anthropic",
+      "generative"
+    ],
+    "feed_id": "simon-willison",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.976,
+      "keywords": 1.2,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
+    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T14:00:00+00:00",
+    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+    "score": 6.514,
+    "matched": [
+      "ai",
+      "chatgpt"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.314,
+      "keywords": 0.6,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T16:00:00+00:00",
+    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+    "score": 6.464,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.564,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+    "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+    "source": "Ars Technica AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T17:14:00+00:00",
+    "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+    "score": 6.419,
+    "matched": [
+      "gemini"
+    ],
+    "feed_id": "ars-technica-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.719,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories",
+    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "source": "Ars Technica AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T19:22:29+00:00",
+    "summary": "NYT wants all Grok models trained on its articles destroyed.",
+    "score": 6.386,
+    "matched": [],
+    "feed_id": "ars-technica-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.986,
+      "keywords": 0.0,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "source": "Google DeepMind",
+    "category": "Labs & Releases",
+    "published": "2026-12-08T14:20:38+00:00",
+    "summary": "",
+    "score": 6.357,
+    "matched": [],
+    "feed_id": "google-deepmind",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 2.357,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "source": "Google AI",
+    "category": "Labs & Releases",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "score": 6.289,
+    "matched": [],
+    "feed_id": "google-ai",
+    "breakdown": {
+      "feed_weight": 3.6,
+      "recency": 2.689,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-08T08:00:00+00:00",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "score": 6.164,
+    "matched": [
+      "ai",
+      "gpt"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.564,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T18:04:02+00:00",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "score": 6.123,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.823,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [\u2026]",
+    "score": 6.089,
+    "matched": [
+      "ai",
+      "gemini"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.689,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+    "source": "Hacker News (AI, 100+ pts)",
+    "category": "Community",
+    "published": "2026-12-08T18:09:27+00:00",
+    "summary": "Article URL: https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations Comments URL: https://news.ycombinator.com/item?id=50812001 Points: 383 # Comments: 168",
+    "score": 6.034,
+    "matched": [
+      "anthropic",
+      "nvidia"
+    ],
+    "feed_id": "hacker-news-ai-100-pts",
+    "breakdown": {
+      "feed_weight": 2.6,
+      "recency": 2.834,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Anthropic makes first payment in record \u00a31.1B settlement",
+    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+    "source": "Hacker News (AI, 100+ pts)",
+    "category": "Community",
+    "published": "2026-12-08T15:34:23+00:00",
+    "summary": "Article URL: https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html Comments URL: https://news.ycombinator.com/item?id=50809692 Points: 125 # Comments: 82",
+    "score": 6.011,
+    "matched": [
+      "anthropic"
+    ],
+    "feed_id": "hacker-news-ai-100-pts",
+    "breakdown": {
+      "feed_weight": 2.6,
+      "recency": 2.511,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T17:00:38+00:00",
+    "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+    "score": 5.991,
+    "matched": [
+      "nvidia"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.691,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "source": "Ars Technica AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T17:53:05+00:00",
+    "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+    "score": 5.9,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "ars-technica-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.8,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Nothing\u2019s $199 notetaking earbuds is the company\u2019s first bet at AI productivity",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T16:00:00+00:00",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "score": 5.864,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.564,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T15:47:40+00:00",
+    "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+    "score": 5.839,
+    "matched": [
+      "nvidia"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.539,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T15:41:08+00:00",
+    "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+    "score": 5.825,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.525,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams.",
+    "score": 5.789,
+    "matched": [
+      "chatgpt",
+      "openai"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.189,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T15:01:22+00:00",
+    "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+    "score": 5.742,
+    "matched": [
+      "openai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.442,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "New York Times sues SpaceX over Grok copyright infringement",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T11:35:34+00:00",
+    "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [\u2026]",
+    "score": 5.714,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.014,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+    "score": 5.689,
+    "matched": [],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.689,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Google Wants AI Art to Grow Up\u2014and Hired an Ex-Apple Designer to Lead the Effort",
+    "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+    "score": 5.689,
+    "matched": [
+      "ai",
+      "deepmind"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.689,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "ExactLLM: Exhaustively Evaluated Language-Model Games for Benchmarking Shapley Value and Interaction Estimators",
+    "url": "https://arxiv.org/abs/2612.11095",
+    "source": "arXiv cs.CL",
+    "category": "Research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2612.11095v1 Announce Type: cross Abstract: Shapley values and Shapley interactions of large language model (LLM) inputs are computed by estimators that query the model on a few hundred coalitions, yet they are evaluated on games whose exact values are cheap: synthetic sums of unanimity games (SOUM) and a small DistilBERT classifier. We release ExactLLM, the complete value tables of 1,960\u2026",
+    "score": 5.689,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-cl",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.189,
+      "keywords": 0.9,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Nothing\u2019s Ear Note is a meeting recorder in a nice pair of headphones",
+    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T16:00:00+00:00",
+    "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [\u2026]",
+    "score": 5.664,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.564,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "State of AI 2026 by OpenRouter",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "source": "Hacker News (AI, 100+ pts)",
+    "category": "Community",
+    "published": "2026-12-08T17:00:16+00:00",
+    "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 115 # Comments: 36",
+    "score": 5.59,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "hacker-news-ai-100-pts",
+    "breakdown": {
+      "feed_weight": 2.6,
+      "recency": 2.69,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T11:00:00+00:00",
+    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "score": 5.539,
+    "matched": [
+      "ai",
+      "inference"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 1.939,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+    "url": "https://arxiv.org/abs/2612.10794",
+    "source": "arXiv cs.CL",
+    "category": "Research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2612.10794v1 Announce Type: new Abstract: Large Language Model (LLM) based agentic systems are increasingly deployed for complex, long-horizon tasks involving reasoning, planning, and tool use. Current evaluation benchmarks rely almost exclusively on final task success, treating the agent's decision-making process as a black box. The outcome-centric approach fails to capture execution\u2026",
+    "score": 5.389,
+    "matched": [
+      "llm",
+      "large language model",
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-cl",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.189,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "ThruVisLies: Assessing How Multimodal LLMs Attribute Rhetoric and Authorial Intent in Misleading Visualizations",
+    "url": "https://arxiv.org/abs/2604.01181",
+    "source": "arXiv cs.CL",
+    "category": "Research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2604.01181v2 Announce Type: replace-cross Abstract: When lay users ask a multimodal Large Language Model (LLM) to interpret a chart, a model that considers the chart misleading also tells them how it misleads and, often implicitly, why. Prior work has benchmarked whether LLMs detect misleading visualizations, but not how they explain them. We use visualization rhetoric as a first analytical\u2026",
+    "score": 5.389,
+    "matched": [
+      "llm",
+      "large language model",
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-cl",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.189,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "The Verge\u2019s 2026 in review",
+    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-08T13:35:49+00:00",
+    "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters\u2019 reflections on the last 12 months of tech, political, and cultural trends. If you\u2019ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [\u2026]",
+    "score": 5.364,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.264,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+    "source": "NVIDIA",
+    "category": "Labs & Releases",
+    "published": "2026-12-08T16:12:03+00:00",
+    "summary": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity\u2019s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations\u2026",
+    "score": 5.29,
+    "matched": [
+      "nvidia"
+    ],
+    "feed_id": "nvidia",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.59,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+    "url": "https://arxiv.org/abs/2612.09085",
+    "source": "arXiv cs.CL",
+    "category": "Research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2612.09085v1 Announce Type: cross Abstract: Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We collect LifeAtlas, a dataset of more than 180k\u2026",
+    "score": 5.089,
+    "matched": [
+      "ai",
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-cl",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.189,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "CustomerSim: Benchmarking and Aligning Multimodal Language Models as Retail User Simulators",
+    "url": "https://arxiv.org/abs/2605.08334",
+    "source": "arXiv cs.CL",
+    "category": "Research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2605.08334v3 Announce Type: replace Abstract: We present CustomerSim, a framework and benchmark for evaluating the ability of Multimodal Large Language Models (MLLMs) to simulate realistic, persona-driven customer behavior in conversational retail environments such as ChatGPT Shopping. While prior work treat user simulation as surface-level dialog generation, our focus is on model ability\u2026",
+    "score": 5.089,
+    "matched": [
+      "chatgpt",
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-cl",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.189,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  }
+]

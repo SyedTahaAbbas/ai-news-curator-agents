@@ -1,205 +1,203 @@
-# AI News Curator - Monday, 07 December 2026
+# AI News Curator - Tuesday, 08 December 2026
 
-*35 stories from the last 24 hours. Generated 2026-12-07 20:43 UTC.*
+*35 stories from the last 24 hours. Generated 2026-12-08 19:29 UTC.*
 
 ## Labs & Releases
 
-### [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)
-`Google AI` · 07 Dec 18:00 UTC · score 6.56
+### [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)
+`Google AI` · 08 Dec 17:00 UTC · score 6.589
 
-Abstract intersecting boxes
+Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.
+
+### [Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/)
+`Google DeepMind` · 08 Dec 14:20 UTC · score 6.357
+
+### [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
+`Google AI` · 08 Dec 17:00 UTC · score 6.289
+
+Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.
+
+### [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
+`OpenAI` · 08 Dec 08:00 UTC · score 6.164
+
+See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
+
+### [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
+`OpenAI` · 08 Dec 05:00 UTC · score 5.789
+
+Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
+
+### [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/)
+`NVIDIA` · 08 Dec 16:12 UTC · score 5.29
+
+Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations…
 
 ## Industry & Press
 
-### [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
-`The Verge AI` · 07 Dec 18:26 UTC · score 7.014
+### [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)
+`TechCrunch AI` · 08 Dec 18:00 UTC · score 6.714
 
-OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing "Interoperable Context" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, \[…\]
+Canva is hoping to attract more users with its Cora assistant after growth slowdown
 
-### [Cohere updates its open source transcription model, launches a nano version](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)
-`TechCrunch AI` · 07 Dec 14:00 UTC · score 6.36
+### [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)
+`MIT Technology Review AI` · 08 Dec 17:00 UTC · score 6.589
 
-Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.
+Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…
 
-### [Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
-`TechCrunch AI` · 07 Dec 20:00 UTC · score 6.21
+### [Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million](https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/)
+`TechCrunch AI` · 08 Dec 14:00 UTC · score 6.514
 
-The new label doesn't indicate that there was no or minimal use of AI in the creation process.
+Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.
 
-### [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)
-`MIT Technology Review AI` · 07 Dec 18:28 UTC · score 6.019
+### [Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)
+`TechCrunch AI` · 08 Dec 16:00 UTC · score 6.464
 
-This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…
+SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.
 
-### [OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
-`TechCrunch AI` · 07 Dec 15:47 UTC · score 5.984
+### [Google unveils Nano Banana 3 image model supporting transparency and layers](https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/)
+`Ars Technica AI` · 08 Dec 17:14 UTC · score 6.419
 
-OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.
+The new model rolls out across Google's Gemini ecosystem today.
 
-### [Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious](https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/)
-`Ars Technica AI` · 07 Dec 17:52 UTC · score 5.745
+### [NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories](https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/)
+`Ars Technica AI` · 08 Dec 19:22 UTC · score 6.386
 
-Admission highlights how Steam's AI disclosure rules can be insufficient.
+NYT wants all Grok models trained on its articles destroyed.
 
-### [QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety](https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/)
-`TechCrunch AI` · 07 Dec 13:00 UTC · score 5.635
+### [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
+`TechCrunch AI` · 08 Dec 18:04 UTC · score 6.123
 
-QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.
+Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.
 
-### [Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz](https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/)
-`Ars Technica AI` · 07 Dec 19:02 UTC · score 5.59
+### [Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator)
+`The Verge AI` · 08 Dec 17:00 UTC · score 6.089
 
-Iran posted photos and video of a beached US Saronic Corsair drone boat.
+Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a "custom style" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One \[…\]
 
-### [OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)
-`MIT Technology Review AI` · 07 Dec 11:21 UTC · score 5.429
+### [US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)
+`TechCrunch AI` · 08 Dec 17:00 UTC · score 5.991
 
-Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…
+The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.
 
-### [Tidal is getting rid of 29 million AI songs nobody asked for](https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/)
-`Ars Technica AI` · 07 Dec 14:27 UTC · score 5.317
+### [Car prices to tick up as AI data centers gobble up chips needed by automakers](https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/)
+`Ars Technica AI` · 08 Dec 17:53 UTC · score 5.9
 
-About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.
+Car buyers prepare to pay the toll as memory chip shortage comes for automakers.
 
-### [Tesla, SpaceX call off merger over disagreements on valuation](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/)
-`TechCrunch AI` · 07 Dec 14:09 UTC · score 5.179
+### [Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/)
+`TechCrunch AI` · 08 Dec 16:00 UTC · score 5.864
 
-Tesla said it is also dissolving its special committee that was formed to handle the merger.
+Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them
 
-### [Welcome to the age of AI paranoia](https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia)
-`The Verge AI` · 07 Dec 12:30 UTC · score 5.072
+### [Nvidia keeps finding out about chip diversion from journalists](https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/)
+`TechCrunch AI` · 08 Dec 15:47 UTC · score 5.839
 
-Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't \[…\]
+Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025
+
+### [Roblox brings its AI game creation tool Build to the US](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/)
+`TechCrunch AI` · 08 Dec 15:41 UTC · score 5.825
+
+Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.
+
+### [The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)
+`TechCrunch AI` · 08 Dec 15:01 UTC · score 5.742
+
+The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.
+
+### [New York Times sues SpaceX over Grok copyright infringement](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright)
+`The Verge AI` · 08 Dec 11:35 UTC · score 5.714
+
+The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or "closely \[…\]
+
+### [Google’s Nano Banana 3 adds layers to take on pro image editing](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)
+`TechCrunch AI` · 08 Dec 17:00 UTC · score 5.689
+
+The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
+
+### [Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort](https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/)
+`Wired AI` · 08 Dec 17:00 UTC · score 5.689
+
+Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.
+
+### [Nothing’s Ear Note is a meeting recorder in a nice pair of headphones](https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones)
+`The Verge AI` · 08 Dec 16:00 UTC · score 5.664
+
+The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest \[…\]
+
+### [Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/)
+`TechCrunch AI` · 08 Dec 11:00 UTC · score 5.539
+
+Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.
+
+### [The Verge’s 2026 in review](https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables)
+`The Verge AI` · 08 Dec 13:35 UTC · score 5.364
+
+2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM \[…\]
 
 ## Research
 
-### [Toward General-Purpose AI: Beyond Next-Token Prediction to Cognitive Architectures](https://arxiv.org/abs/2507.00951)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 5.235
+### [ExactLLM: Exhaustively Evaluated Language-Model Games for Benchmarking Shapley Value and Interaction Estimators](https://arxiv.org/abs/2612.11095)
+`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.689
 
-arXiv:2507.00951v4 Announce Type: replace Abstract: Can machines truly think, reason, and adapt beyond pattern imitation? Recent foundation models, including agentic systems and inference-time reasoning extensions, perform strongly on language, vision, and multi-modal tasks, yet most remain grounded in token-level prediction within autoregressive frameworks. On cognitively demanding benchmarks…
+arXiv:2612.11095v1 Announce Type: cross Abstract: Shapley values and Shapley interactions of large language model (LLM) inputs are computed by estimators that query the model on a few hundred coalitions, yet they are evaluated on games whose exact values are cheap: synthetic sums of unanimity games (SOUM) and a small DistilBERT classifier. We release ExactLLM, the complete value tables of 1,960…
 
-### [TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift](https://arxiv.org/abs/2612.06351)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
+### [When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems](https://arxiv.org/abs/2612.10794)
+`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.389
 
-arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large…
+arXiv:2612.10794v1 Announce Type: new Abstract: Large Language Model (LLM) based agentic systems are increasingly deployed for complex, long-horizon tasks involving reasoning, planning, and tool use. Current evaluation benchmarks rely almost exclusively on final task success, treating the agent's decision-making process as a black box. The outcome-centric approach fails to capture execution…
 
-### [AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights](https://arxiv.org/abs/2612.06726)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
+### [ThruVisLies: Assessing How Multimodal LLMs Attribute Rhetoric and Authorial Intent in Misleading Visualizations](https://arxiv.org/abs/2604.01181)
+`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.389
 
-arXiv:2612.06726v1 Announce Type: new Abstract: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A run succeeds only if its edit…
+arXiv:2604.01181v2 Announce Type: replace-cross Abstract: When lay users ask a multimodal Large Language Model (LLM) to interpret a chart, a model that considers the chart misleading also tells them how it misleads and, often implicitly, why. Prior work has benchmarked whether LLMs detect misleading visualizations, but not how they explain them. We use visualization rhetoric as a first analytical…
 
-### [Beyond Source Records: Benchmarking Memory Control in LLM Agents](https://arxiv.org/abs/2612.06827)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
+### [LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces](https://arxiv.org/abs/2612.09085)
+`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.089
 
-arXiv:2612.06827v1 Announce Type: new Abstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We present an experimental framework and a 600-scenario benchmark covering three history types and four…
+arXiv:2612.09085v1 Announce Type: cross Abstract: Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We collect LifeAtlas, a dataset of more than 180k…
 
-### [Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments](https://arxiv.org/abs/2612.07299)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
+### [CustomerSim: Benchmarking and Aligning Multimodal Language Models as Retail User Simulators](https://arxiv.org/abs/2605.08334)
+`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.089
 
-arXiv:2612.07299v1 Announce Type: new Abstract: Entity resolution (ER) over heterogeneous IoT data requires each incoming entity to be related to a shared, FAIR-compliant representation such as a Smart Data Model (SDM). This article evaluates lightweight open-source language models (LMs) for this data model identification step with two benchmarks that share the task, the constrained prompt and…
+arXiv:2605.08334v3 Announce Type: replace Abstract: We present CustomerSim, a framework and benchmark for evaluating the ability of Multimodal Large Language Models (MLLMs) to simulate realistic, persona-driven customer behavior in conversational retail environments such as ChatGPT Shopping. While prior work treat user simulation as surface-level dialog generation, our focus is on model ability…
 
-### [Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2612.06700)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
+## Community
 
-arXiv:2612.06700v1 Announce Type: cross Abstract: Reinforcement learning with verifiable rewards (RLVR) has achieved impressive benchmark gains in multimodal large language models (MLLMs), yet whether these improvements reflect genuine visual grounding remains unclear. We investigate this through Blind RL, which removes visual inputs during training but restores them at evaluation. Surprisingly,…
+### [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)
+`Simon Willison` · 08 Dec 19:17 UTC · score 6.576
 
-### [Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels](https://arxiv.org/abs/2612.06798)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
+Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography
 
-arXiv:2612.06798v1 Announce Type: cross Abstract: LLM-based coding agents now write GPU kernels in minutes. Agentic optimization loops and kernel benchmark leaderboards accept these kernels once they pass a handful of tests. Yet passing those tests says nothing about their memory or thread safety. We present the first large-scale empirical study of this gap, spanning eight frontier and…
+### [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations)
+`Hacker News (AI, 100+ pts)` · 08 Dec 18:09 UTC · score 6.034
 
-### [Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights](https://arxiv.org/abs/2612.07194)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
+Article URL: https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations Comments URL: https://news.ycombinator.com/item?id=50812001 Points: 383 # Comments: 168
 
-arXiv:2612.07194v1 Announce Type: cross Abstract: We study when frontier language models can infer network behavior from weights and improve networks through direct weight edits. We evaluate GPT-6 Astra, Claude Fable 5.1, and Kimi K3.1 Pro using controlled modifications of released networks and a suite of identification, construction, and repair tasks. Three policies that retain a released Pong…
+### [Anthropic makes first payment in record £1.1B settlement](https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html)
+`Hacker News (AI, 100+ pts)` · 08 Dec 15:34 UTC · score 6.011
 
-### [JouleShare: Request-Level Energy Attribution for Batched LLM Serving](https://arxiv.org/abs/2608.00026)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
+Article URL: https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html Comments URL: https://news.ycombinator.com/item?id=50809692 Points: 125 # Comments: 82
 
-arXiv:2608.00026v2 Announce Type: replace Abstract: Batched LLM serving improves throughput but complicates energy accounting. GPU power telemetry is aggregate, whereas sustainability reporting, chargeback, and workload analysis often require request-level energy charges. Existing inference-energy benchmarks report model-, phase-, or token-level energy, and recent carbon-accounting work motivates…
+### [State of AI 2026 by OpenRouter](https://openrouter.ai/state-of-ai/2026)
+`Hacker News (AI, 100+ pts)` · 08 Dec 17:00 UTC · score 5.59
 
-### [When Does Multimodal Learning Help in Healthcare? A Benchmark on EHR and Chest X-Ray Fusion](https://arxiv.org/abs/2602.23614)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
-
-arXiv:2602.23614v2 Announce Type: replace-cross Abstract: Machine learning holds promise for advancing clinical decision support, yet it remains unclear when multimodal learning truly helps in practice, particularly under modality missingness and fairness constraints. We conduct a systematic benchmark of multimodal fusion between Electronic Health Records (EHR) and chest X-rays (CXR) on…
-
-### [FastKernels: Benchmarking GPU Kernel Generation in Production](https://arxiv.org/abs/2605.23215)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.935
-
-arXiv:2605.23215v3 Announce Type: replace-cross Abstract: LLM-based agents for GPU kernel generation are advancing rapidly, but the benchmarks they optimize against evaluate kernels in isolation, with synthetic inputs and weak baselines, rewarding sandbox speedups that break or vanish in real inference systems. We introduce FastKernels, a benchmark of 384 tasks drawn from 47 representative…
-
-### [Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL](https://arxiv.org/abs/2612.06867)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2612.06867v1 Announce Type: new Abstract: Recent LLM-based Text2SQL frameworks have achieved remarkable performance, yet their high inference latency and token costs pose significant barriers to practical deployment. Small open-source models offer a more cost-effective alternative, while they frequently suffer from inadequate schema grounding, leading to incorrect column-table associations…
-
-### [FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development](https://arxiv.org/abs/2612.06918)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2612.06918v1 Announce Type: new Abstract: General-purpose large language models (LLMs) are beginning to predict biological outcomes directly from sequences and experimental context, yet whether these intrinsic capabilities extend across end-to-end drug discovery and development remains unclear. We introduce FrontierDrugBench, an expert-designed benchmark of 1,154 tasks across five domains…
-
-### [EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics](https://arxiv.org/abs/2612.06967)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2612.06967v1 Announce Type: new Abstract: Large language models are increasingly used as automatic judges, yet high accuracy on a fixed benchmark does not show that a judge is responding to the evidence that should determine its decision. We introduce EVIDENCEFLIP, a counterfactual audit protocol that tests two complementary properties of trustworthy evaluation: sensitivity to…
-
-### [AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling](https://arxiv.org/abs/2612.07180)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2612.07180v1 Announce Type: new Abstract: The multi-satellite Earth observation scheduling problem (MSEOSP) requires maximizing observation reward under coupled time-window, attitude slewing, and dynamic resource constraints. However, traditional solvers need manual tuning, while direct prompting, function-level evolution, and preset pipelines limit how large language models (LLMs) design…
-
-### [Approximate Bayesian inference with exchangeable distributions for neurosymbolic AI](https://arxiv.org/abs/2612.07231)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2612.07231v1 Announce Type: new Abstract: Approximate Bayesian inference has driven significant advances in probabilistic machine learning at the basis of modern generative modelling. However, many successful Bayesian methods, such as variational inference or sequential Monte Carlo, often struggle in discrete domains with complex structure. In particular, their application to the challenges…
-
-### [Three Types of Cost-Aware LLM Routing](https://arxiv.org/abs/2612.07500)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2612.07500v1 Announce Type: new Abstract: Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilities and inference costs without modifying model…
-
-### [When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction](https://arxiv.org/abs/2612.07780)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2612.07780v1 Announce Type: new Abstract: Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications. We present a human-centered…
-
-### [CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving](https://arxiv.org/abs/2612.06583)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2612.06583v1 Announce Type: cross Abstract: Anomaly detection is essential for safe autonomous driving, yet existing benchmarks provide limited support for evaluating rare, diverse, and temporally evolving edge cases. We introduce CarlAnomaly, a large-scale synthetic benchmark for multimodal anomaly detection in autonomous driving. Generated in CARLA, CarlAnomaly provides synchronized RGB,…
-
-### [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](https://arxiv.org/abs/2612.07894)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2612.07894v1 Announce Type: cross Abstract: Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target…
-
-### [Rethinking Patient Education as Multi-turn Multi-modal Interaction](https://arxiv.org/abs/2604.14656)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2604.14656v2 Announce Type: replace Abstract: Most medical multimodal benchmarks focus on static tasks such as image question answering, report generation, and plain-language rewriting. Patient education is more demanding: systems must identify relevant evidence across images, direct patients to relevant regions, explain findings accessibly, and respond to confusion or distress. Yet prior…
-
-### [ChiProgramBench: Can LLM Agents Rebuild Black-Box Circuits from Pin-Level Experiments?](https://arxiv.org/abs/2611.31082)
-`arXiv cs.AI` · 07 Dec 05:00 UTC · score 4.635
-
-arXiv:2611.31082v3 Announce Type: replace Abstract: Understanding and rebuilding a system that can be run but not fully inspected is a core engineering skill. One designs experiments, forms hypotheses about how the system works, tests and revises them, and finally builds a replacement. To evaluate this capability in LLM agents, we present ChiProgramBench, a benchmark of 18 tasks derived from…
+Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 115 # Comments: 36
 
 ---
 
 <details><summary>Feeds that did not respond</summary>
 
-- **Hacker News (AI, 100+ pts)** - HTTP 502
 - **Import AI** - HTTP 403
 - **VentureBeat AI** - HTTP 429
-- **arXiv cs.CL** - no entries (\<unknown\>:2:0: syntax error)
-- **arXiv cs.LG** - no entries (\<unknown\>:2:0: syntax error)
+- **arXiv cs.AI** - no entries
+- **arXiv cs.LG** - no entries
 - **r/LocalLLaMA** - HTTP 429
 - **r/MachineLearning** - HTTP 429
 - **r/artificial** - HTTP 429
-- ⚠️ VentureBeat AI has been unreachable for 92 days
-- ⚠️ r/artificial has been unreachable for 23 days
-- ⚠️ r/MachineLearning has been unreachable for 20 days
-- ⚠️ r/LocalLLaMA has been unreachable for 19 days
-- ⚠️ arXiv cs.LG has been unreachable for 10 days
-- ⚠️ arXiv cs.CL has been unreachable for 3 days
+- ⚠️ VentureBeat AI has been unreachable for 93 days
+- ⚠️ r/artificial has been unreachable for 24 days
+- ⚠️ r/MachineLearning has been unreachable for 21 days
+- ⚠️ r/LocalLLaMA has been unreachable for 20 days
+- ⚠️ arXiv cs.LG has been unreachable for 11 days
 
 </details>
