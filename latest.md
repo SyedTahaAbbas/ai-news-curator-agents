@@ -1,187 +1,185 @@
-# AI News Curator - Tuesday, 08 December 2026
+# AI News Curator - Wednesday, 09 December 2026
 
-*35 stories from the last 24 hours. Generated 2026-12-08 19:29 UTC.*
+*35 stories from the last 24 hours. Generated 2026-12-09 22:21 UTC.*
 
 ## Labs & Releases
 
-### [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)
-`Google AI` · 08 Dec 17:00 UTC · score 6.589
+### [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)
+`OpenAI` · 09 Dec 18:00 UTC · score 7.054
 
-Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.
+Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
 
-### [Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/)
-`Google DeepMind` · 08 Dec 14:20 UTC · score 6.357
+### [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
+`OpenAI` · 09 Dec 16:00 UTC · score 6.804
 
-### [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
-`Google AI` · 08 Dec 17:00 UTC · score 6.289
+Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
 
-Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.
+### [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)
+`Google AI` · 09 Dec 17:00 UTC · score 6.229
 
-### [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
-`OpenAI` · 08 Dec 08:00 UTC · score 6.164
+Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.
 
-See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
+### [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
+`OpenAI` · 09 Dec 09:00 UTC · score 5.929
 
-### [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
-`OpenAI` · 08 Dec 05:00 UTC · score 5.789
+New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
 
-Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
+### [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+`Hugging Face` · 09 Dec 19:14 UTC · score 5.91
 
-### [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/)
-`NVIDIA` · 08 Dec 16:12 UTC · score 5.29
-
-Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations…
+### [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
+`Hugging Face` · 09 Dec 17:04 UTC · score 5.339
 
 ## Industry & Press
 
-### [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)
-`TechCrunch AI` · 08 Dec 18:00 UTC · score 6.714
+### [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
+`TechCrunch AI` · 09 Dec 22:19 UTC · score 7.495
 
-Canva is hoping to attract more users with its Cora assistant after growth slowdown
+Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.
 
-### [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)
-`MIT Technology Review AI` · 08 Dec 17:00 UTC · score 6.589
+### [World Mechanics launches with $30 million to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/)
+`TechCrunch AI` · 09 Dec 21:17 UTC · score 7.066
 
-Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…
+A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.
 
-### [Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million](https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/)
-`TechCrunch AI` · 08 Dec 14:00 UTC · score 6.514
+### [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
+`TechCrunch AI` · 09 Dec 21:48 UTC · score 6.831
 
-Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.
+n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.
 
-### [Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)
-`TechCrunch AI` · 08 Dec 16:00 UTC · score 6.464
+### [As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)
+`TechCrunch AI` · 09 Dec 17:50 UTC · score 6.334
 
-SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.
+The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.
 
-### [Google unveils Nano Banana 3 image model supporting transparency and layers](https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/)
-`Ars Technica AI` · 08 Dec 17:14 UTC · score 6.419
+### [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)
+`MIT Technology Review AI` · 09 Dec 14:54 UTC · score 6.267
 
-The new model rolls out across Google's Gemini ecosystem today.
+In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…
 
-### [NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories](https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/)
-`Ars Technica AI` · 08 Dec 19:22 UTC · score 6.386
+### [Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/)
+`TechCrunch AI` · 09 Dec 17:00 UTC · score 6.229
 
-NYT wants all Grok models trained on its articles destroyed.
+Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.
 
-### [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
-`TechCrunch AI` · 08 Dec 18:04 UTC · score 6.123
+### [Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)
+`TechCrunch AI` · 09 Dec 14:30 UTC · score 6.217
 
-Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.
+Google has launched its own breed of cute little AI helpers.
 
-### [Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator)
-`The Verge AI` · 08 Dec 17:00 UTC · score 6.089
+### [Claude’s new explore page will let you find artifacts created by your colleagues](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)
+`TechCrunch AI` · 09 Dec 19:00 UTC · score 6.179
 
-Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a "custom style" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One \[…\]
+Anthropic is also releasing a curated page of public artifacts.
 
-### [US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)
-`TechCrunch AI` · 08 Dec 17:00 UTC · score 5.991
+### [AgentPhone raises $4.5M to give AI agents their own phone numbers](https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/)
+`TechCrunch AI` · 09 Dec 15:25 UTC · score 6.032
 
-The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.
+The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.
 
-### [Car prices to tick up as AI data centers gobble up chips needed by automakers](https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/)
-`Ars Technica AI` · 08 Dec 17:53 UTC · score 5.9
+### [ChatGPT is once again Apple’s most downloaded free iPhone app in the US](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/)
+`TechCrunch AI` · 09 Dec 17:47 UTC · score 6.029
 
-Car buyers prepare to pay the toll as memory chip shortage comes for automakers.
+ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.
 
-### [Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/)
-`TechCrunch AI` · 08 Dec 16:00 UTC · score 5.864
+### [AI’s Jevons paradox may be losing steam](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)
+`TechCrunch AI` · 09 Dec 20:04 UTC · score 6.014
 
-Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them
+New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.
 
-### [Nvidia keeps finding out about chip diversion from journalists](https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/)
-`TechCrunch AI` · 08 Dec 15:47 UTC · score 5.839
+### [Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China](https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/)
+`Ars Technica AI` · 09 Dec 21:15 UTC · score 5.962
 
-Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025
+First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.
 
-### [Roblox brings its AI game creation tool Build to the US](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/)
-`TechCrunch AI` · 08 Dec 15:41 UTC · score 5.825
+### [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
+`TechCrunch AI` · 09 Dec 20:53 UTC · score 5.815
 
-Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.
+Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.
 
-### [The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)
-`TechCrunch AI` · 08 Dec 15:01 UTC · score 5.742
+### [New York governor says she made ‘over 500’ reforms with the help of AI](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms)
+`The Verge AI` · 09 Dec 12:00 UTC · score 5.704
 
-The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.
+New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across \[…\]
 
-### [New York Times sues SpaceX over Grok copyright infringement](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright)
-`The Verge AI` · 08 Dec 11:35 UTC · score 5.714
+### [The Guy Behind Siri Wants to Make Online Shopping Less Scammy](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
+`Wired AI` · 09 Dec 19:45 UTC · score 5.673
 
-The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or "closely \[…\]
+AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.
 
-### [Google’s Nano Banana 3 adds layers to take on pro image editing](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)
-`TechCrunch AI` · 08 Dec 17:00 UTC · score 5.689
+### [Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot](https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/)
+`TechCrunch AI` · 09 Dec 16:30 UTC · score 5.567
 
-The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
+Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.
 
-### [Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort](https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/)
-`Wired AI` · 08 Dec 17:00 UTC · score 5.689
+### [OpenAI ‘Power Users’ Are Driving Up Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
+`Wired AI` · 09 Dec 21:00 UTC · score 5.529
 
-Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.
+A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.
 
-### [Nothing’s Ear Note is a meeting recorder in a nice pair of headphones](https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones)
-`The Verge AI` · 08 Dec 16:00 UTC · score 5.664
+### [The transition to post-quantum cryptography is urgent but confusing](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing)
+`The Verge AI` · 09 Dec 17:34 UTC · score 5.501
 
-The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest \[…\]
+The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to "immediately accelerate the transition to post-quantum cryptography" and the world's tech giants sounding the alarm about secretive AI findings that underscore "weaknesses in some \[…\]
 
-### [Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/)
-`TechCrunch AI` · 08 Dec 11:00 UTC · score 5.539
+### [Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis)
+`The Verge AI` · 09 Dec 14:30 UTC · score 5.417
 
-Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.
+Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized "Minis" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning \[…\]
 
-### [The Verge’s 2026 in review](https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables)
-`The Verge AI` · 08 Dec 13:35 UTC · score 5.364
+### [Reflection Robotics’ new model aims to one-shot electronics manufacturing](https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/)
+`TechCrunch AI` · 09 Dec 12:00 UTC · score 5.304
 
-2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM \[…\]
+It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth \[…\]
+
+### [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare)
+`The Verge AI` · 09 Dec 18:20 UTC · score 5.297
+
+Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed \[…\]
+
+### [This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too](https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/)
+`TechCrunch AI` · 09 Dec 14:00 UTC · score 5.254
+
+Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.
+
+### [Fraud prevention as a catalyst for growth](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/)
+`MIT Technology Review AI` · 09 Dec 14:22 UTC · score 5.001
+
+At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…
 
 ## Research
 
-### [ExactLLM: Exhaustively Evaluated Language-Model Games for Benchmarking Shapley Value and Interaction Estimators](https://arxiv.org/abs/2612.11095)
-`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.689
+### [A Survey on Multimodal Benchmarks: In the Era of Large AI Models](https://arxiv.org/abs/2409.18142)
+`arXiv cs.AI` · 09 Dec 05:00 UTC · score 5.029
 
-arXiv:2612.11095v1 Announce Type: cross Abstract: Shapley values and Shapley interactions of large language model (LLM) inputs are computed by estimators that query the model on a few hundred coalitions, yet they are evaluated on games whose exact values are cheap: synthetic sums of unanimity games (SOUM) and a small DistilBERT classifier. We release ExactLLM, the complete value tables of 1,960…
+arXiv:2409.18142v3 Announce Type: replace Abstract: The rapid evolution of Multimodal Large Language Models (MLLMs) has brought substantial advancements in artificial intelligence, significantly enhancing the capability to understand and generate multimodal content. As MLLMs advance toward omni-modal perception, reflective self-improvement, unified synthesis, and autonomous agency, evaluation has…
 
-### [When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems](https://arxiv.org/abs/2612.10794)
-`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.389
+### [The Automated but Risky Game: Modeling and Benchmarking LLM-Based Agent-to-Agent Negotiations and Transactions in Consumer Markets](https://arxiv.org/abs/2506.00073)
+`arXiv cs.AI` · 09 Dec 05:00 UTC · score 4.729
 
-arXiv:2612.10794v1 Announce Type: new Abstract: Large Language Model (LLM) based agentic systems are increasingly deployed for complex, long-horizon tasks involving reasoning, planning, and tool use. Current evaluation benchmarks rely almost exclusively on final task success, treating the agent's decision-making process as a black box. The outcome-centric approach fails to capture execution…
-
-### [ThruVisLies: Assessing How Multimodal LLMs Attribute Rhetoric and Authorial Intent in Misleading Visualizations](https://arxiv.org/abs/2604.01181)
-`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.389
-
-arXiv:2604.01181v2 Announce Type: replace-cross Abstract: When lay users ask a multimodal Large Language Model (LLM) to interpret a chart, a model that considers the chart misleading also tells them how it misleads and, often implicitly, why. Prior work has benchmarked whether LLMs detect misleading visualizations, but not how they explain them. We use visualization rhetoric as a first analytical…
-
-### [LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces](https://arxiv.org/abs/2612.09085)
-`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.089
-
-arXiv:2612.09085v1 Announce Type: cross Abstract: Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We collect LifeAtlas, a dataset of more than 180k…
-
-### [CustomerSim: Benchmarking and Aligning Multimodal Language Models as Retail User Simulators](https://arxiv.org/abs/2605.08334)
-`arXiv cs.CL` · 08 Dec 05:00 UTC · score 5.089
-
-arXiv:2605.08334v3 Announce Type: replace Abstract: We present CustomerSim, a framework and benchmark for evaluating the ability of Multimodal Large Language Models (MLLMs) to simulate realistic, persona-driven customer behavior in conversational retail environments such as ChatGPT Shopping. While prior work treat user simulation as surface-level dialog generation, our focus is on model ability…
+arXiv:2506.00073v5 Announce Type: replace Abstract: AI agents are increasingly used in consumer-facing applications to assist with tasks such as product search, negotiation, and transaction execution. In this paper, we explore a future scenario where both consumers and merchants authorize AI agents to fully automate negotiations and transactions. We aim to answer two key questions: (1) Do…
 
 ## Community
 
-### [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)
-`Simon Willison` · 08 Dec 19:17 UTC · score 6.576
+### [Anthropic CEO Approved Torrenting Pirated Books for AI Training](https://twitter.com/i/trending/2130681329087906197)
+`Hacker News (AI, 100+ pts)` · 09 Dec 18:43 UTC · score 5.746
 
-Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography
+Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 305 # Comments: 144
 
-### [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations)
-`Hacker News (AI, 100+ pts)` · 08 Dec 18:09 UTC · score 6.034
+### [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
+`Hacker News (AI, 100+ pts)` · 09 Dec 17:06 UTC · score 5.543
 
-Article URL: https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations Comments URL: https://news.ycombinator.com/item?id=50812001 Points: 383 # Comments: 168
+Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 192 # Comments: 182
 
-### [Anthropic makes first payment in record £1.1B settlement](https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html)
-`Hacker News (AI, 100+ pts)` · 08 Dec 15:34 UTC · score 6.011
+### [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/)
+`Hacker News (AI, 100+ pts)` · 09 Dec 14:33 UTC · score 5.224
 
-Article URL: https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html Comments URL: https://news.ycombinator.com/item?id=50809692 Points: 125 # Comments: 82
+Article URL: https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/ Comments URL: https://news.ycombinator.com/item?id=50823054 Points: 114 # Comments: 163
 
-### [State of AI 2026 by OpenRouter](https://openrouter.ai/state-of-ai/2026)
-`Hacker News (AI, 100+ pts)` · 08 Dec 17:00 UTC · score 5.59
+### [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
+`Hacker News (AI, 100+ pts)` · 09 Dec 14:23 UTC · score 4.903
 
-Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 115 # Comments: 36
+Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has…
 
 ---
 
@@ -189,15 +187,12 @@ Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.y
 
 - **Import AI** - HTTP 403
 - **VentureBeat AI** - HTTP 429
-- **arXiv cs.AI** - no entries
-- **arXiv cs.LG** - no entries
 - **r/LocalLLaMA** - HTTP 429
 - **r/MachineLearning** - HTTP 429
 - **r/artificial** - HTTP 429
-- ⚠️ VentureBeat AI has been unreachable for 93 days
-- ⚠️ r/artificial has been unreachable for 24 days
-- ⚠️ r/MachineLearning has been unreachable for 21 days
-- ⚠️ r/LocalLLaMA has been unreachable for 20 days
-- ⚠️ arXiv cs.LG has been unreachable for 11 days
+- ⚠️ VentureBeat AI has been unreachable for 94 days
+- ⚠️ r/artificial has been unreachable for 25 days
+- ⚠️ r/MachineLearning has been unreachable for 22 days
+- ⚠️ r/LocalLLaMA has been unreachable for 21 days
 
 </details>
