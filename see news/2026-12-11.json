@@ -1,0 +1,702 @@
+[
+  {
+    "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T21:59:56+00:00",
+    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [\u2026]",
+    "score": 7.945,
+    "matched": [
+      "ai",
+      "chatgpt",
+      "claude",
+      "gemini"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.745,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "source": "Google AI",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T17:00:00+00:00",
+    "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "score": 6.62,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "google-ai",
+    "breakdown": {
+      "feed_weight": 3.6,
+      "recency": 2.12,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Cryptography for normies",
+    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T17:37:01+00:00",
+    "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking [\u2026]",
+    "score": 6.497,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.197,
+      "keywords": 0.3,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Google\u2019s new Gemini transcription models are built right into the app",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T19:29:32+00:00",
+    "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [\u2026]",
+    "score": 6.432,
+    "matched": [
+      "ai",
+      "gemini"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.432,
+      "keywords": 0.6,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T14:00:00+00:00",
+    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "score": 6.345,
+    "matched": [
+      "ai",
+      "openai"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.745,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.",
+    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "source": "Ars Technica AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T19:48:22+00:00",
+    "summary": "Panos Panay hints at smart glasses and various form factors.",
+    "score": 6.171,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "ars-technica-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.471,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T15:00:00+00:00",
+    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "score": 6.17,
+    "matched": [
+      "openai"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.87,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Accurate, robust transcription for real-world audio",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "source": "Google DeepMind",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T17:06:40+00:00",
+    "summary": "",
+    "score": 6.134,
+    "matched": [],
+    "feed_id": "google-deepmind",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 2.134,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T21:28:16+00:00",
+    "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+    "score": 6.079,
+    "matched": [
+      "ai",
+      "nvidia"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.679,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T21:20:03+00:00",
+    "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+    "score": 5.962,
+    "matched": [
+      "nvidia"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.662,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T21:14:59+00:00",
+    "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "score": 5.951,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.651,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T18:49:39+00:00",
+    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+    "score": 5.949,
+    "matched": [
+      "ai",
+      "gemini"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.349,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T08:00:00+00:00",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "score": 5.895,
+    "matched": [
+      "ai",
+      "gpt",
+      "openai"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 0.995,
+      "keywords": 0.9,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T15:20:13+00:00",
+    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+    "score": 5.812,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 1.912,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T12:00:00+00:00",
+    "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
+    "score": 5.795,
+    "matched": [
+      "openai"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.495,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "Google DeepMind",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T13:59:25+00:00",
+    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "score": 5.744,
+    "matched": [],
+    "feed_id": "google-deepmind",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.744,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "source": "Google AI",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T17:00:00+00:00",
+    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "score": 5.72,
+    "matched": [],
+    "feed_id": "google-ai",
+    "breakdown": {
+      "feed_weight": 3.6,
+      "recency": 2.12,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "source": "Google AI",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T17:00:00+00:00",
+    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "score": 5.72,
+    "matched": [],
+    "feed_id": "google-ai",
+    "breakdown": {
+      "feed_weight": 3.6,
+      "recency": 2.12,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Jensen Huang\u2019s Classified Testimony Enrages Members of House Intel Committee",
+    "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T23:21:20+00:00",
+    "summary": "\u201cThere are days in this job where you get sick to your stomach,\u201d said Republican Pat Fallon following the Nvidia CEO\u2019s closed-door testimony.",
+    "score": 5.615,
+    "matched": [
+      "nvidia"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.915,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "source": "Google AI",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T16:00:00+00:00",
+    "summary": "A barn in a grass field",
+    "score": 5.595,
+    "matched": [],
+    "feed_id": "google-ai",
+    "breakdown": {
+      "feed_weight": 3.6,
+      "recency": 1.995,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model",
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T20:31:32+00:00",
+    "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+    "score": 5.561,
+    "matched": [
+      "ai",
+      "nvidia"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.561,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T14:58:02+00:00",
+    "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+    "score": 5.466,
+    "matched": [
+      "anthropic",
+      "nvidia"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 1.866,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "source": "Hugging Face",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T19:15:09+00:00",
+    "summary": "",
+    "score": 5.402,
+    "matched": [],
+    "feed_id": "hugging-face",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.402,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T16:39:55+00:00",
+    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "score": 5.378,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.078,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+    "source": "Ars Technica AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T17:25:57+00:00",
+    "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+    "score": 5.274,
+    "matched": [
+      "gemini"
+    ],
+    "feed_id": "ars-technica-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.174,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "I wore Google\u2019s trendy new AI glasses for a week",
+    "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T14:00:00+00:00",
+    "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [\u2026]",
+    "score": 5.145,
+    "matched": [
+      "ai",
+      "gemini"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 1.745,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "source": "NVIDIA",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T17:00:35+00:00",
+    "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work \u2014 building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [\u2026]",
+    "score": 5.121,
+    "matched": [
+      "ai",
+      "nvidia"
+    ],
+    "feed_id": "nvidia",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.121,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Only AI Can Understand \u2018Neuralese.\u2019 That\u2019s a Problem for Humans",
+    "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T18:38:50+00:00",
+    "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+    "score": 5.026,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.326,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T16:00:00+00:00",
+    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+    "score": 4.995,
+    "matched": [],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 1.995,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T15:00:00+00:00",
+    "summary": "Today, I\u2019m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic\u2019s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the [\u2026]",
+    "score": 4.97,
+    "matched": [
+      "anthropic"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 1.87,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-10T13:00:00+00:00",
+    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "score": 4.92,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 1.62,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "source": "Hugging Face",
+    "category": "Labs & Releases",
+    "published": "2026-12-10T15:05:52+00:00",
+    "summary": "",
+    "score": 4.882,
+    "matched": [],
+    "feed_id": "hugging-face",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 1.882,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
+    "url": "https://arxiv.org/abs/2612.14924",
+    "source": "arXiv cs.LG",
+    "category": "Research",
+    "published": "2026-12-10T05:00:00+00:00",
+    "summary": "arXiv:2612.14924v1 Announce Type: new Abstract: We present OpenFrogNano, an open-source 4B coding agent trained through three rounds of reinforcement learning (RL) from the post-trained Qwen/Qwen3.5-4B checkpoint, without additional supervised fine-tuning or teacher trajectory distillation. The release includes three successive model checkpoints, 794 repository-grounded Python tasks, the\u2026",
+    "score": 4.82,
+    "matched": [
+      "fine-tun*",
+      "reinforcement learning"
+    ],
+    "feed_id": "arxiv-cs-lg",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 0.62,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+    "url": "https://arxiv.org/abs/2612.15170",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-10T05:00:00+00:00",
+    "summary": "arXiv:2612.15170v1 Announce Type: new Abstract: Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released multimodal checkpoints respond very differently. Some recover residual scale in the first block, while others stay near\u2026",
+    "score": 4.52,
+    "matched": [
+      "multimodal"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 0.62,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+    "url": "https://arxiv.org/abs/2612.15271",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-10T05:00:00+00:00",
+    "summary": "arXiv:2612.15271v1 Announce Type: new Abstract: An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other people, and that is the hard\u2026",
+    "score": 4.52,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 0.62,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  }
+]
