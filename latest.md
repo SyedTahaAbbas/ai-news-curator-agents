@@ -1,177 +1,185 @@
 # AI News Curator - Wednesday, 16 December 2026
 
-*35 stories from the last 24 hours. Generated 2026-12-16 02:55 UTC.*
+*35 stories from the last 24 hours. Generated 2026-12-16 17:55 UTC.*
 
 ## Labs & Releases
 
-### [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming)
-`OpenAI` · 15 Dec 18:00 UTC · score 6.485
+### [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)
+`Google DeepMind` · 16 Dec 16:00 UTC · score 7.061
 
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+### [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security)
+`Hugging Face` · 16 Dec 12:20 UTC · score 5.603
 
-### [The judgement bubble](https://openai.com/index/the-judgement-bubble)
-`OpenAI` · 15 Dec 18:00 UTC · score 6.185
+### [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)
+`OpenAI` · 16 Dec 00:00 UTC · score 5.36
 
-Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-
-### [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
-`Google DeepMind` · 15 Dec 17:53 UTC · score 6.172
-
-### [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)
-`Google AI` · 15 Dec 18:00 UTC · score 6.085
-
-a video showing the flow launch film
-
-### [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
-`Google DeepMind` · 15 Dec 18:01 UTC · score 5.889
-
-### [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/)
-`Google AI` · 15 Dec 15:00 UTC · score 5.41
-
-Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”
-
-### [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/)
-`Google AI` · 15 Dec 14:00 UTC · score 5.285
-
-Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At the top right is the Google G
-
-### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
-`OpenAI` · 15 Dec 08:00 UTC · score 5.235
-
-Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
-
-### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
-`Hugging Face` · 15 Dec 18:00 UTC · score 5.187
-
-### [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
-`Google DeepMind` · 15 Dec 09:55 UTC · score 5.176
-
-### [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)
-`OpenAI` · 15 Dec 06:00 UTC · score 4.985
-
-Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
-
-### [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
-`Hugging Face` · 15 Dec 15:47 UTC · score 4.61
-
-### [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)
-`Hugging Face` · 15 Dec 15:13 UTC · score 4.538
+Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
 
 ## Industry & Press
 
-### [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
-`TechCrunch AI` · 15 Dec 23:35 UTC · score 7.083
+### [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity)
+`The Verge AI` · 16 Dec 13:13 UTC · score 6.712
 
-Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.
+Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies \[…\]
 
-### [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)
-`The Verge AI` · 15 Dec 18:46 UTC · score 6.282
+### [Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)
+`TechCrunch AI` · 16 Dec 17:39 UTC · score 6.268
 
-Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. \[…\]
+Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.
 
-### [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)
-`The Verge AI` · 15 Dec 21:09 UTC · score 5.981
+### [OpenAI thinks AI agents need to get simpler](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview)
+`The Verge AI` · 16 Dec 16:33 UTC · score 6.229
 
-The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement \[…\]
+Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of \[…\]
 
-### [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
-`TechCrunch AI` · 15 Dec 23:48 UTC · score 5.912
+### [Photoshop and Lightroom will let you disable generative AI](https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai)
+`The Verge AI` · 16 Dec 15:45 UTC · score 6.129
 
-The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.
+After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off "all generative AI features in Creative Cloud" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency \[…\]
 
-### [Google announces Lyria 4 music AI with more "creative control"](https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/)
-`Ars Technica AI` · 15 Dec 18:00 UTC · score 5.887
+### [Adobe will let Photoshop and Lightroom users turn off generative AI](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/)
+`TechCrunch AI` · 16 Dec 14:00 UTC · score 6.11
 
-The DeepMind team believes Lyria 4 can be an element of your creative expression.
+Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.
 
-### [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)
-`The Verge AI` · 15 Dec 16:30 UTC · score 5.698
+### [Google will pay $1B FTC settlement, let kids opt out of AI in schools](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/)
+`Ars Technica AI` · 16 Dec 17:49 UTC · score 6.087
 
-There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from \[…\]
+FTC gets Google to cave to parents’ demands on AI search in schools.
 
-### [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
-`TechCrunch AI` · 15 Dec 21:34 UTC · score 5.632
+### [Ramp’s valuation nearly doubles in 6 months with $3B raise](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)
+`TechCrunch AI` · 16 Dec 15:54 UTC · score 6.049
 
-While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.
+Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.
 
-### [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
-`TechCrunch AI` · 15 Dec 20:49 UTC · score 5.539
+### [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/)
+`MIT Technology Review AI` · 16 Dec 13:00 UTC · score 5.985
 
-The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.
+From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…
 
-### [Will a cuter robot get physical AI into homes faster?](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/)
-`TechCrunch AI` · 15 Dec 20:28 UTC · score 5.495
+### [ChatGPT’s Skydive is a wild vision of the AI computer future](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on)
+`The Verge AI` · 16 Dec 13:00 UTC · score 5.785
 
-Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.
+I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's \[…\]
 
-### [Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)
-`The Verge AI` · 15 Dec 21:45 UTC · score 5.455
+### [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)
+`MIT Technology Review AI` · 16 Dec 13:30 UTC · score 5.747
 
-Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like "pulling specs from a PDF to fill out web \[…\]
+For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…
 
-### [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
-`TechCrunch AI` · 15 Dec 19:48 UTC · score 5.412
+### [Meta adds teen safety features, including 15-minute break reminders, after $18B settlement](https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/)
+`TechCrunch AI` · 16 Dec 15:34 UTC · score 5.706
 
-AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.
+Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.
 
-### [Public’s new trading platform is built around AI](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)
-`The Verge AI` · 15 Dec 16:03 UTC · score 5.342
+### [ChatGPT helped a man fight Airbnb. But his use of AI could cost him.](https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/)
+`Ars Technica AI` · 16 Dec 12:15 UTC · score 5.693
 
-The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could \[…\]
+Kansas man fighting Airbnb faces sanctions over his AI use.
 
-### [Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
-`TechCrunch AI` · 15 Dec 14:00 UTC · score 5.285
+### [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)
+`MIT Technology Review AI` · 16 Dec 14:00 UTC · score 5.51
 
-The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
+The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…
 
-### [In 2026, AI entertainment was still too sloppy for its own good](https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky)
-`The Verge AI` · 15 Dec 12:00 UTC · score 5.135
+### [‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal](https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/)
+`Wired AI` · 16 Dec 11:00 UTC · score 5.435
 
-Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how \[…\]
+The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.
 
-### [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
-`TechCrunch AI` · 15 Dec 15:11 UTC · score 5.134
+### [AI shopping is glitchy, messy, and maybe great for business](https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism)
+`The Verge AI` · 16 Dec 12:00 UTC · score 5.36
 
-Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
-
-### [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
-`The Verge AI` · 15 Dec 19:00 UTC · score 5.11
-
-Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 \[…\]
-
-### [Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)
-`Ars Technica AI` · 15 Dec 18:49 UTC · score 5.088
-
-The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.
-
-### [Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)
-`The Verge AI` · 15 Dec 18:12 UTC · score 5.011
-
-Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including "sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics." The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing \[…\]
-
-### [Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)
-`The Verge AI` · 15 Dec 16:46 UTC · score 4.831
-
-The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its \[…\]
-
-### [Fujifilm issues warning as vibe-coded firmware goes viral](https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software)
-`The Verge AI` · 15 Dec 11:30 UTC · score 4.775
-
-Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than "Genuine Software" on its digital cameras may "cause damage" to the device \[…\]
+The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as \[…\]
 
 ## Research
 
-### [Predicting the Multidimensional Impact of Generative AI in Education: Integrating Computational, Educational and Viability Benchmarks](https://arxiv.org/abs/2612.21076)
-`arXiv cs.AI` · 15 Dec 05:00 UTC · score 4.76
+### [When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench](https://arxiv.org/abs/2611.14581)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.885
 
-arXiv:2612.21076v1 Announce Type: new Abstract: While educational evaluation has a longstanding scientific tradition, the integration of generative artificial intelligence (GenAI) into educational technology (EdTech) introduces new measurement uncertainties concerning the relationships between computational capabilities, pedagogical behaviour and educational outcomes. An integrated measurement…
+arXiv:2611.14581v2 Announce Type: replace-cross Abstract: Agentic workflows, in which a large language model (LLM) calls tools to read and write data, are evaluated in two ways. Benchmarks compare the final state against a gold answer. Deployed services usually have none, so teams often use an LLM judge that reads the transcript. This paper measures whether the two are interchangeable. We ran…
+
+### [Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach](https://arxiv.org/abs/2612.23640)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.585
+
+arXiv:2612.23640v1 Announce Type: new Abstract: Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end resource use. We instrument the open-source Biomni framework and serialize visible trajectories as normalized, step-aligned traces of outcomes, tokens,…
+
+### [SpeCo: Unifying Draft Model Training for Speculative Decoding](https://arxiv.org/abs/2612.23918)
+`arXiv cs.LG` · 16 Dec 05:00 UTC · score 5.585
+
+arXiv:2612.23918v1 Announce Type: new Abstract: Speculative decoding accelerates large language model (LLM) inference and rollout-intensive workflows such as reinforcement learning (RL). However, newly released target models require standalone drafter training, while policy updates during RL may rapidly degrade fixed drafters. We introduce SpeCo, a unified framework supporting both standalone…
+
+### [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.285
+
+arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source…
+
+### [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.285
+
+arXiv:2612.23324v1 Announce Type: new Abstract: AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages against fixed harm taxonomies, overlooking contextual violations and tenant-specific policies. We introduce A2X-MultiLabel, a multi-label benchmark for…
+
+### [NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data](https://arxiv.org/abs/2612.23422)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.285
+
+arXiv:2612.23422v1 Announce Type: new Abstract: Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present NeMo Safe Synthesizer, an open-source library for generating ordered mixed-type records under a shared schema. It jointly models numeric, categorical,…
+
+### [KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU](https://arxiv.org/abs/2612.24105)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.285
+
+arXiv:2612.24105v1 Announce Type: new Abstract: As AI workloads demand more computation, accelerating operators that account for a substantial share of runtime can reduce overall latency. Large language models (LLMs) can use hardware feedback to iteratively refine kernel implementations and adapt them to different accelerators. However, existing benchmarks provide limited insight into how…
+
+### [Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems](https://arxiv.org/abs/2612.24283)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.285
+
+arXiv:2612.24283v1 Announce Type: new Abstract: Intelligent systems that operate in the real world, whether generating future predictions, executing embodied instructions, or interpreting complex visual scenes, share a common prerequisite: the ability to reason about when and why events occur. Despite this shared dependency, multimodal large language models (MLLMs), world models, and…
+
+### [Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](https://arxiv.org/abs/2612.24800)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.285
+
+arXiv:2612.24800v1 Announce Type: new Abstract: Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present \\projectname{} 1.0, an open-source framework built on a dual-loop architecture that pairs model…
+
+### [Client-Side Measurement of Free-Tier LLM Inference: Server-Side TTFT Tails and Reasoning Overhead across Three Providers](https://arxiv.org/abs/2612.22965)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.285
+
+arXiv:2612.22965v1 Announce Type: cross Abstract: From 6,604 client-side probe samples (2026-09-25 to 2026-09-29, one request per provider every 3 minutes; Groq gpt-oss-20b, Gemini flash-lite, Mistral ministral-3b) we report a three-way 429 forensics result. Groq's 36.2% refusal rate is our own 200k/day token-quota exhaustion: the probe oversubscribed its token budget 1.52x (631.3 tokens/request…
+
+### [MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms](https://arxiv.org/abs/2612.23039)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 5.285
+
+arXiv:2612.23039v1 Announce Type: cross Abstract: Constraint Acquisition and Mathematical Programming (MP) model mining from domain knowledge artifacts have been reported in ways that are hard to compare and reproduce. This is due to the absence of broadly accepted experimental protocols, the use of bespoke benchmarks, ad-hoc quality measures, incompatible data formats, and differing MP model…
+
+### [What Does a Routing Oracle Measure Under Stochastic Decoding? Coupling, Scorer Choice, and Single-Commit Ceilings](https://arxiv.org/abs/2607.03436)
+`arXiv cs.LG` · 16 Dec 05:00 UTC · score 5.285
+
+arXiv:2607.03436v4 Announce Type: replace Abstract: Benchmarks for large language model (LLM) routing often compare a router, which sends each query to one model, with a hindsight oracle that counts a query as solved if any model in the pool answered it correctly. When models sample their answers at random, this comparison mixes two things: choosing the right model, which is what a router tries…
+
+### [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](https://arxiv.org/abs/2612.23623)
+`arXiv cs.AI` · 16 Dec 05:00 UTC · score 4.985
+
+arXiv:2612.23623v1 Announce Type: new Abstract: Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only one part of this capability and differ in software environments,…
 
 ## Community
 
-### [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
-`Hacker News (AI, 100+ pts)` · 15 Dec 16:19 UTC · score 4.876
+### [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
+`Hacker News (AI, 100+ pts)` · 16 Dec 15:19 UTC · score 6.174
 
-Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 170 # Comments: 105
+Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 172 # Comments: 55
+
+### [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+`Hacker News (AI, 100+ pts)` · 16 Dec 16:22 UTC · score 5.706
+
+Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 143 # Comments: 77
+
+### [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
+`Hacker News (AI, 100+ pts)` · 16 Dec 15:54 UTC · score 5.649
+
+Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 252 # Comments: 69
+
+### [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
+`Hacker News (AI, 100+ pts)` · 16 Dec 11:02 UTC · score 5.04
+
+Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 546 # Comments: 329
 
 ---
 
@@ -179,14 +187,13 @@ Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycom
 
 - **Import AI** - HTTP 403
 - **VentureBeat AI** - HTTP 429
-- **arXiv cs.CL** - no entries
-- **arXiv cs.LG** - no entries (\<unknown\>:2:0: syntax error)
+- **arXiv cs.CL** - no entries (\<unknown\>:2:0: syntax error)
 - **r/LocalLLaMA** - HTTP 429
 - **r/MachineLearning** - HTTP 429
 - **r/artificial** - HTTP 429
-- ⚠️ VentureBeat AI has been unreachable for 100 days
-- ⚠️ r/artificial has been unreachable for 31 days
-- ⚠️ r/MachineLearning has been unreachable for 28 days
-- ⚠️ r/LocalLLaMA has been unreachable for 27 days
+- ⚠️ VentureBeat AI has been unreachable for 101 days
+- ⚠️ r/artificial has been unreachable for 32 days
+- ⚠️ r/MachineLearning has been unreachable for 29 days
+- ⚠️ r/LocalLLaMA has been unreachable for 28 days
 
 </details>
