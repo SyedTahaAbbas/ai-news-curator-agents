@@ -1,201 +1,192 @@
-# AI News Curator - Tuesday, 15 December 2026
+# AI News Curator - Wednesday, 16 December 2026
 
-*35 stories from the last 24 hours. Generated 2026-12-15 03:32 UTC.*
+*35 stories from the last 24 hours. Generated 2026-12-16 02:55 UTC.*
 
 ## Labs & Releases
 
-### [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)
-`OpenAI` · 14 Dec 20:00 UTC · score 6.358
+### [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming)
+`OpenAI` · 15 Dec 18:00 UTC · score 6.485
 
-Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
+OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
 
-### [Meet Skydive](https://openai.com/index/meet-skydive)
-`OpenAI` · 14 Dec 18:00 UTC · score 6.108
+### [The judgement bubble](https://openai.com/index/the-judgement-bubble)
+`OpenAI` · 15 Dec 18:00 UTC · score 6.185
 
-Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
 
-### [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)
-`OpenAI` · 14 Dec 18:00 UTC · score 6.108
+### [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
+`Google DeepMind` · 15 Dec 17:53 UTC · score 6.172
 
-Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+### [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)
+`Google AI` · 15 Dec 18:00 UTC · score 6.085
 
-### [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding)
-`OpenAI` · 14 Dec 12:00 UTC · score 5.658
+a video showing the flow launch film
 
-OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
+### [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
+`Google DeepMind` · 15 Dec 18:01 UTC · score 5.889
 
-### [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)
-`Hugging Face` · 14 Dec 21:49 UTC · score 5.587
+### [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/)
+`Google AI` · 15 Dec 15:00 UTC · score 5.41
 
-### [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/)
-`NVIDIA` · 14 Dec 17:00 UTC · score 4.685
+Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”
 
-Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots \[…\]
+### [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/)
+`Google AI` · 15 Dec 14:00 UTC · score 5.285
+
+Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At the top right is the Google G
+
+### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
+`OpenAI` · 15 Dec 08:00 UTC · score 5.235
+
+Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
+
+### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
+`Hugging Face` · 15 Dec 18:00 UTC · score 5.187
+
+### [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
+`Google DeepMind` · 15 Dec 09:55 UTC · score 5.176
+
+### [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)
+`OpenAI` · 15 Dec 06:00 UTC · score 4.985
+
+Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
+
+### [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
+`Hugging Face` · 15 Dec 15:47 UTC · score 4.61
+
+### [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)
+`Hugging Face` · 15 Dec 15:13 UTC · score 4.538
 
 ## Industry & Press
 
-### [Perplexity raises at $35B valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
-`TechCrunch AI` · 14 Dec 20:41 UTC · score 6.346
+### [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
+`TechCrunch AI` · 15 Dec 23:35 UTC · score 7.083
 
-Perplexity's pivot to enterprise AI is working.
+Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.
 
-### [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)
-`The Verge AI` · 14 Dec 18:32 UTC · score 6.176
+### [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)
+`The Verge AI` · 15 Dec 18:46 UTC · score 6.282
 
-Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS \[…\]
+Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. \[…\]
 
-### [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
-`TechCrunch AI` · 15 Dec 00:46 UTC · score 5.956
+### [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)
+`The Verge AI` · 15 Dec 21:09 UTC · score 5.981
 
-Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.
+The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement \[…\]
 
-### [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)
-`The Verge AI` · 14 Dec 19:00 UTC · score 5.633
+### [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+`TechCrunch AI` · 15 Dec 23:48 UTC · score 5.912
 
-OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, \[…\]
+The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.
 
-### [Kara raises $8.2M to cool AI chips with lab-grown diamonds](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
-`TechCrunch AI` · 14 Dec 17:00 UTC · score 5.583
+### [Google announces Lyria 4 music AI with more "creative control"](https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/)
+`Ars Technica AI` · 15 Dec 18:00 UTC · score 5.887
 
-Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.
+The DeepMind team believes Lyria 4 can be an element of your creative expression.
 
-### [Gemini AI is getting a Muse-like agentic makeover](https://www.theverge.com/tech/1055733/google-gemini-ai-agent)
-`The Verge AI` · 14 Dec 17:00 UTC · score 5.383
+### [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)
+`The Verge AI` · 15 Dec 16:30 UTC · score 5.698
 
-Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and \[…\]
+There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from \[…\]
 
-### [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
-`TechCrunch AI` · 14 Dec 19:38 UTC · score 5.313
+### [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
+`TechCrunch AI` · 15 Dec 21:34 UTC · score 5.632
 
-Skydive allows you to control your computer by speaking to OpenAI's models directly.
+While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.
 
-### [Apple says Siri Recap and Live Rewind won’t ship with its latest software update](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
-`TechCrunch AI` · 14 Dec 19:32 UTC · score 5.301
+### [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
+`TechCrunch AI` · 15 Dec 20:49 UTC · score 5.539
 
-Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.
+The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.
 
-### [Apple is delaying Siri Recap and Live Rewind](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind)
-`The Verge AI` · 14 Dec 18:16 UTC · score 5.242
+### [Will a cuter robot get physical AI into homes faster?](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/)
+`TechCrunch AI` · 15 Dec 20:28 UTC · score 5.495
 
-Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. "We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community," Apple spokesperson \[…\]
+Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.
 
-### [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)
-`MIT Technology Review AI` · 14 Dec 18:07 UTC · score 5.125
+### [Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)
+`The Verge AI` · 15 Dec 21:45 UTC · score 5.455
 
-This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…
+Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like "pulling specs from a PDF to fill out web \[…\]
 
-### [Google’s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
-`TechCrunch AI` · 14 Dec 17:00 UTC · score 4.983
+### [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
+`TechCrunch AI` · 15 Dec 19:48 UTC · score 5.412
 
-Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.
+AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.
 
-### [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
-`The Verge AI` · 14 Dec 17:37 UTC · score 4.861
+### [Public’s new trading platform is built around AI](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)
+`The Verge AI` · 15 Dec 16:03 UTC · score 5.342
 
-If you ask John Ternus, Apple isn't "passive" on AI - it just doesn't want to "ship technology for technology's sake." Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind \[…\]
+The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could \[…\]
 
-### [The free Gemini Agent begins rolling out in Gemini app today](https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/)
-`Ars Technica AI` · 14 Dec 17:00 UTC · score 4.784
+### [Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+`TechCrunch AI` · 15 Dec 14:00 UTC · score 5.285
 
-The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.
+The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
 
-### [Publishers say Meta planned book-scanning operation to train AI on millions of titles](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning)
-`The Verge AI` · 14 Dec 15:27 UTC · score 4.59
+### [In 2026, AI entertainment was still too sloppy for its own good](https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky)
+`The Verge AI` · 15 Dec 12:00 UTC · score 5.135
 
-Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out "Project Vellum," an operation that at \[…\]
+Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how \[…\]
 
-### [Stack Overflow’s boss insists it isn’t dying](https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex)
-`The Verge AI` · 14 Dec 15:00 UTC · score 4.533
+### [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
+`TechCrunch AI` · 15 Dec 15:11 UTC · score 5.134
 
-Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack \[…\]
+Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
 
-### [Google Takes on Meta’s Muse With Gemini Agent](https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/)
-`Wired AI` · 14 Dec 17:01 UTC · score 4.388
+### [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
+`The Verge AI` · 15 Dec 19:00 UTC · score 5.11
 
-Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.
+Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 \[…\]
 
-### [AI vultures devour remains of bankrupt companies and feast on employee data](https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/)
-`Ars Technica AI` · 14 Dec 12:00 UTC · score 4.161
+### [Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)
+`Ars Technica AI` · 15 Dec 18:49 UTC · score 5.088
 
-FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.
+The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.
 
-### [Doctors are getting paid $500 an hour to create AI clones of themselves](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/)
-`MIT Technology Review AI` · 14 Dec 10:00 UTC · score 4.108
+### [Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)
+`The Verge AI` · 15 Dec 18:12 UTC · score 5.011
 
-Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…
+Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including "sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics." The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing \[…\]
+
+### [Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)
+`The Verge AI` · 15 Dec 16:46 UTC · score 4.831
+
+The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its \[…\]
+
+### [Fujifilm issues warning as vibe-coded firmware goes viral](https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software)
+`The Verge AI` · 15 Dec 11:30 UTC · score 4.775
+
+Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than "Genuine Software" on its digital cameras may "cause damage" to the device \[…\]
 
 ## Research
 
-### [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](https://arxiv.org/abs/2612.17570)
-`arXiv cs.AI` · 14 Dec 05:00 UTC · score 4.683
+### [Predicting the Multidimensional Impact of Generative AI in Education: Integrating Computational, Educational and Viability Benchmarks](https://arxiv.org/abs/2612.21076)
+`arXiv cs.AI` · 15 Dec 05:00 UTC · score 4.76
 
-arXiv:2612.17570v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly important for agentic and scientific computing workflows. With large open-weight models exceeding the aggregate HBM capacity of a single GPU-based node, inference deployments often span multiple nodes over heterogeneous interconnects. Choosing the appropriate parallelization strategy is crucial for…
-
-### [SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation](https://arxiv.org/abs/2612.17476)
-`arXiv cs.AI` · 14 Dec 05:00 UTC · score 4.383
-
-arXiv:2612.17476v1 Announce Type: cross Abstract: Static PDF question-answering benchmarks that measure an LLM's capability to understand enterprise documents have a shelf life. Once released, they are memorized, leaked into training data, become stale, and over-fit within a release cycle. Our research aims to stop shipping one more static corpus and ship the benchmark generator instead. In this…
-
-### [When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers](https://arxiv.org/abs/2612.18568)
-`arXiv cs.LG` · 14 Dec 05:00 UTC · score 4.383
-
-arXiv:2612.18568v1 Announce Type: cross Abstract: Can a language model retain its ability to follow instructions even as its safeguards weaken? We study two open-weight models with circuit breakers, Llama 3 8B and Mistral 7B. In our benchmark comparison, we clip activations along a direction estimated from requests that elicit incoherent responses and from benign controls. Plain clipping uses one…
-
-### [The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2](https://arxiv.org/abs/2612.17348)
-`arXiv cs.CL` · 14 Dec 05:00 UTC · score 4.383
-
-arXiv:2612.17348v1 Announce Type: new Abstract: Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first of ten candidates; GPQA Diamond has been reported to fix its answer the same way…
-
-### [Containing Rogue AI Swarms with Defender Agents](https://arxiv.org/abs/2612.18956)
-`arXiv cs.AI` · 14 Dec 05:00 UTC · score 4.083
-
-arXiv:2612.18956v1 Announce Type: new Abstract: In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its own agents. The incident raises a question that remains largely untested in AI control research: how a lab can contain…
-
-### [CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://arxiv.org/abs/2612.18102)
-`arXiv cs.AI` · 14 Dec 05:00 UTC · score 4.083
-
-arXiv:2612.18102v1 Announce Type: cross Abstract: LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks…
-
-### [Reliability of Copula-Based Missing-Modality Inference under Dependence Shift](https://arxiv.org/abs/2612.18316)
-`arXiv cs.AI` · 14 Dec 05:00 UTC · score 4.083
-
-arXiv:2612.18316v1 Announce Type: cross Abstract: Probabilistic multimodal inference requires a model of how missing measurements dependon available observations. A fitted conditional distribution may be accurate within a trainingpopulation yet unreliable when cross-modal associations change. We investigate this issue usinga controlled synthetic benchmark with two nonlinearly transformned…
-
-### [DiagChain: A Diagnostic Benchmark for Evaluating LLM Agents on Evidence-Grounded Attack Chain Reconstruction](https://arxiv.org/abs/2608.03591)
-`arXiv cs.AI` · 14 Dec 05:00 UTC · score 4.083
-
-arXiv:2608.03591v2 Announce Type: replace-cross Abstract: Large Language Model (LLM) agents offer a promising approach to attack chain reconstruction by retrieving and interpreting heterogeneous telemetry to infer ordered attacker actions. However, existing benchmarks mainly evaluate final outputs or aggregate accuracy, providing limited insight into how errors arise and propagate across…
-
-### [The Scar of RL: Membership Inference Attack for Reasoning Models](https://arxiv.org/abs/2612.18954)
-`arXiv cs.LG` · 14 Dec 05:00 UTC · score 4.083
-
-arXiv:2612.18954v1 Announce Type: new Abstract: Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership…
+arXiv:2612.21076v1 Announce Type: new Abstract: While educational evaluation has a longstanding scientific tradition, the integration of generative artificial intelligence (GenAI) into educational technology (EdTech) introduces new measurement uncertainties concerning the relationships between computational capabilities, pedagogical behaviour and educational outcomes. An integrated measurement…
 
 ## Community
 
-### [sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/)
-`Simon Willison` · 14 Dec 22:41 UTC · score 5.696
+### [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
+`Hacker News (AI, 100+ pts)` · 15 Dec 16:19 UTC · score 4.876
 
-Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils…
-
-### [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)
-`Simon Willison` · 14 Dec 23:01 UTC · score 5.136
-
-AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. \[...\] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has…
+Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 170 # Comments: 105
 
 ---
 
 <details><summary>Feeds that did not respond</summary>
 
-- **Hacker News (AI, 100+ pts)** - HTTP 502
 - **Import AI** - HTTP 403
 - **VentureBeat AI** - HTTP 429
+- **arXiv cs.CL** - no entries
+- **arXiv cs.LG** - no entries (\<unknown\>:2:0: syntax error)
 - **r/LocalLLaMA** - HTTP 429
 - **r/MachineLearning** - HTTP 429
 - **r/artificial** - HTTP 429
-- ⚠️ VentureBeat AI has been unreachable for 99 days
-- ⚠️ r/artificial has been unreachable for 30 days
-- ⚠️ r/MachineLearning has been unreachable for 27 days
-- ⚠️ r/LocalLLaMA has been unreachable for 26 days
+- ⚠️ VentureBeat AI has been unreachable for 100 days
+- ⚠️ r/artificial has been unreachable for 31 days
+- ⚠️ r/MachineLearning has been unreachable for 28 days
+- ⚠️ r/LocalLLaMA has been unreachable for 27 days
 
 </details>
