@@ -1,0 +1,748 @@
+[
+  {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "source": "MIT Technology Review AI",
+    "category": "Industry & Press",
+    "published": "2026-12-17T09:40:09+00:00",
+    "summary": "It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to\u2026",
+    "score": 6.323,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "mit-technology-review-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.423,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Open models had a moment this year: Here's what you need to know about them.",
+    "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+    "source": "Ars Technica AI",
+    "category": "Industry & Press",
+    "published": "2026-12-17T12:00:05+00:00",
+    "summary": "Experts explain why open models don\u2019t work quite like open source software.",
+    "score": 6.114,
+    "matched": [],
+    "feed_id": "ars-technica-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.714,
+      "keywords": 0.0,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "PerfectTed is making AI everyone\u2019s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-17T00:00:00+00:00",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "score": 6.114,
+    "matched": [
+      "ai",
+      "chatgpt",
+      "openai"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.214,
+      "keywords": 0.9,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "What does it cost an AI reviewer to find a bug?",
+    "url": "https://arxiv.org/abs/2612.25690",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.25690v1 Announce Type: cross Abstract: Does more reasoning effort help an AI code reviewer find more bugs when it can post only a few comments? We tested seven AI models on 150 benchmark pull requests and on 160 historical and 20 new open-source pull requests. Without a comment limit, three of four models found a larger share of known bugs at high effort. These three models also posted\u2026",
+    "score": 6.039,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data",
+    "url": "https://arxiv.org/abs/2612.26234",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.26234v1 Announce Type: cross Abstract: In weight-space programming (WSP), a large language model (LLM) writes the weights of a small neural network by hand, without gradient descent. On tabular data, recent work finds that such networks are competitive with fitted learners, but it evaluates them on public benchmarks that the LLM may have memorised, so it cannot tell domain knowledge\u2026",
+    "score": 6.039,
+    "matched": [
+      "neural network",
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-17T13:30:00+00:00",
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [\u2026]",
+    "score": 6.002,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.902,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+    "url": "https://arxiv.org/abs/2612.25837",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.25837v1 Announce Type: new Abstract: A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training. We built a 200-case benchmark covering ten\u2026",
+    "score": 5.739,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events",
+    "url": "https://arxiv.org/abs/2612.26048",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.26048v1 Announce Type: new Abstract: Recent advances in Artificial Intelligence (AI) have revolutionized ocean forecasting, enabling AI models to outperform leading physics-based numerical models. Meanwhile, climate change is driving increasingly frequent ocean extremes, such as marine heatwaves and low-oxygen events, which are characterized by rare occurrence, long duration, broad\u2026",
+    "score": 5.739,
+    "matched": [
+      "ai",
+      "artificial intelligence",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+    "url": "https://arxiv.org/abs/2612.26529",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.26529v1 Announce Type: new Abstract: Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single structural root: agentic security is fundamentally\u2026",
+    "score": 5.739,
+    "matched": [
+      "ai",
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?",
+    "url": "https://arxiv.org/abs/2612.26541",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.26541v1 Announce Type: new Abstract: We propose ProSeek-Bench, a benchmark for online need commitment that jointly evaluates implicit-need recognition, evidence acquisition, and intervention timing in proactive mobile assistance. To examine whether plausible need predictions translate into timely, evidence-supported assistance, we construct 373 replayable episodes across GUI-Only,\u2026",
+    "score": 5.739,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+    "url": "https://arxiv.org/abs/2612.27096",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.27096v1 Announce Type: new Abstract: Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable\u2026",
+    "score": 5.739,
+    "matched": [
+      "ai",
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
+    "url": "https://arxiv.org/abs/2612.26400",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.26400v1 Announce Type: cross Abstract: The energy efficiency of an AI system should be judged by how efficiently it accomplishes useful tasks, not only by how efficiently it generates tokens. The distinction matters most for agents, where extra model calls, retries and wrong answers raise energy without a proportional gain in successful outcomes. Measuring it requires choosing which\u2026",
+    "score": 5.739,
+    "matched": [
+      "ai",
+      "nvidia",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists",
+    "url": "https://arxiv.org/abs/2607.11079",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2607.11079v2 Announce Type: replace Abstract: Existing benchmarks for scientific data analysis evaluate LLMs primarily on code execution or workflow completion, overlooking that scientific analysis serves to support distinct types of scientific claims: hypothesis exploration, statistical inference, mechanistic explanation, each with different assumptions and validity criteria. We introduce\u2026",
+    "score": 5.739,
+    "matched": [
+      "ai",
+      "inference",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Evaluation of Multilingual Competence in Multi-Turn Instruction Following for Low-Resource Languages",
+    "url": "https://arxiv.org/abs/2612.22364",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.22364v2 Announce Type: replace-cross Abstract: Multi-turn instruction-following benchmarks are predominantly evaluated in English, leaving large language model behavior in many African languages insufficiently examined. We build parallel Swahili, Luganda, and Kinyarwanda versions of 80 two-turn MT-Bench items and compare one proprietary generator with two open-weight Qwen2.5 models. We\u2026",
+    "score": 5.739,
+    "matched": [
+      "large language model",
+      "open-weight*",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+    "url": "https://arxiv.org/abs/2612.25603",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there\u2026",
+    "score": 5.439,
+    "matched": [
+      "machine learning",
+      "llm",
+      "agentic",
+      "fine-tun*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+    "url": "https://arxiv.org/abs/2612.25928",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.25928v1 Announce Type: new Abstract: In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an\u2026",
+    "score": 5.439,
+    "matched": [
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+    "url": "https://arxiv.org/abs/2612.26079",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.26079v1 Announce Type: new Abstract: Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and\u2026",
+    "score": 5.439,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+    "url": "https://arxiv.org/abs/2612.26367",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.26367v1 Announce Type: new Abstract: LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models. A feasible assembly order must exist, and the\u2026",
+    "score": 5.439,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents",
+    "url": "https://arxiv.org/abs/2612.25240",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.25240v1 Announce Type: cross Abstract: The increasing adoption of Artificial Intelligence (AI) into Supervisory Technology (SupTech) has significantly transformed and accelerated many supervisory activities; yet, several tasks still require supervisors to manually inspect financial products and directly interact with financial institutions. Among these tasks, the assessment of\u2026",
+    "score": 5.439,
+    "matched": [
+      "ai",
+      "artificial intelligence",
+      "agentic",
+      "multimodal"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+    "url": "https://arxiv.org/abs/2612.25601",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.25601v1 Announce Type: cross Abstract: Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. The scenario set, scoring rule, and run conditions are rarely pinned, so results cannot be compared or re-run. We present AgentOrdeal, a benchmark specified before it is implemented. Specification 1.0 defines a fixed battery of 91\u2026",
+    "score": 5.439,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging",
+    "url": "https://arxiv.org/abs/2612.26938",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.26938v1 Announce Type: cross Abstract: Deep learning models for endoscopic image analysis must cope with degradations such as blur, noise and uneven illumination, which often affect only part of the frame. Robustness benchmarks in medical imaging, however, mostly corrupt the whole image and report only the impact on the task metric. They cannot tell whether the damage from a local\u2026",
+    "score": 5.439,
+    "matched": [
+      "deep learning",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps",
+    "url": "https://arxiv.org/abs/2612.26952",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.26952v1 Announce Type: cross Abstract: The same large language model (LLM), quantized to the same Microscaling (MX) floating-point format, produces different inference results on NVIDIA Hopper and Blackwell GPUs. Using cross-architecture emulation, we demonstrate that the matrix multiply-accumulate (MMA) accumulation microarchitecture alone (all left as implementation-defined in the\u2026",
+    "score": 5.439,
+    "matched": [
+      "llm",
+      "large language model",
+      "nvidia",
+      "inference"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "RW-Post: Auditable Evidence-Grounded Multimodal Fact-Checking in the Wild",
+    "url": "https://arxiv.org/abs/2512.22933",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2512.22933v5 Announce Type: replace Abstract: Multimodal misinformation increasingly leverages visual persuasion, where repurposed or manipulated images strengthen misleading text. We present RW-Post, a post-aligned text-image benchmark for real-world multimodal fact-checking with auditable annotations: each instance links the original social-media post with reasoning traces and evidence\u2026",
+    "score": 5.439,
+    "matched": [
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows",
+    "url": "https://arxiv.org/abs/2609.37053",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2609.37053v2 Announce Type: replace Abstract: Multimodal GUI agents have achieved impressive results on general software benchmarks, yet their ability to operate professional scientific software remains largely unexplored. In materials science, sparse domain-specific web data, specialized interfaces, and tacit workflow conventions create blind spots that general-purpose pretraining cannot\u2026",
+    "score": 5.439,
+    "matched": [
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "url": "https://arxiv.org/abs/2611.38800",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2611.38800v2 Announce Type: replace Abstract: As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of\u2026",
+    "score": 5.439,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+    "url": "https://arxiv.org/abs/2612.10785",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.10785v2 Announce Type: replace Abstract: Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself. However, how well current models can do this in science\u2026",
+    "score": 5.439,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle",
+    "url": "https://arxiv.org/abs/2612.22656",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.22656v3 Announce Type: replace Abstract: Frontier AI agents perform strongly on coding and reasoning benchmarks, yet these advances have not produced reliable decision-making in economically consequential workflows such as digital marketing. We argue that this disconnect reflects a core evaluation gap: existing benchmarks reward closed-form answers or surface file completion rather\u2026",
+    "score": 5.439,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
+    "url": "https://arxiv.org/abs/2506.21931",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2506.21931v3 Announce Type: replace-cross Abstract: Retrieval-Augmented Generation (RAG) can improve recommendation by adding external context to large language model (LLM) prompts, but existing approaches rely on static retrieval heuristics that miss nuanced, evolving user preferences. We introduce ARAG, an Agentic Retrieval-Augmented Generation framework for personalized recommendation.\u2026",
+    "score": 5.439,
+    "matched": [
+      "llm",
+      "large language model",
+      "agentic",
+      "retrieval augmented"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Vision-language models lag human performance on physical dynamics and intent reasoning",
+    "url": "https://arxiv.org/abs/2601.01547",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2601.01547v4 Announce Type: replace-cross Abstract: Spatial intelligence is central to embodied cognition, yet contemporary AI systems still struggle to reason about physical interactions in open-world human environments. Despite strong performance on controlled benchmarks, vision-language models often fail to jointly model physical dynamics, reference frames, and the latent human\u2026",
+    "score": 5.439,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "TOUR: A Trajectory-Level Unlearning Benchmark for Offline Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2607.21111",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2607.21111v2 Announce Type: replace-cross Abstract: Offline Reinforcement Learning (RL) agents are trained on fixed behavioral trajectories, which makes trajectory-level deletion important when selected data must be removed after training. Evaluating such deletion is difficult because a lower membership score can reflect trajectory removal, residual memorization visible to another attack,\u2026",
+    "score": 5.439,
+    "matched": [
+      "reinforcement learning",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Intra-Architecture Source Attribution for Stable Diffusion: A New Task with Benchmark Dataset and Baseline",
+    "url": "https://arxiv.org/abs/2611.06000",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2611.06000v2 Announce Type: replace-cross Abstract: Designing systems that attribute a generated image to its source model has lately become a major area of AI research. Most existing datasets and systems related to image source attribution are targeted towards the detection of architectural signatures of the source models. Distinct from this, focusing on stable diffusion, we introduce a\u2026",
+    "score": 5.439,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Saturn: the frontier time-series foundation model for physical systems",
+    "url": "https://arxiv.org/abs/2612.23735",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.23735v2 Announce Type: replace-cross Abstract: No source on Earth produces more data than factories, 10,000 times more than all daily YouTube uploads combined, recorded to answer three important questions from a physical system: which operational regime it is in, whether it is drifting from nominal operation, and whether an event is coming. Most time-series benchmarks score value\u2026",
+    "score": 5.439,
+    "matched": [
+      "foundation model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.839,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+    "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-17T11:45:00+00:00",
+    "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it\u2014the other says it\u2019s not his problem that people don\u2019t fact-check.",
+    "score": 5.383,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.683,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+    "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-17T10:00:00+00:00",
+    "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+    "score": 5.164,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.464,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-17T00:21:58+00:00",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own AI safety practices.",
+    "score": 5.16,
+    "matched": [
+      "ai",
+      "openai",
+      "anthropic"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 1.26,
+      "keywords": 0.9,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  }
+]
