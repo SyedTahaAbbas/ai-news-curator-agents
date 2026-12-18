@@ -1,0 +1,753 @@
+[
+  {
+    "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-18T13:00:03+00:00",
+    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [\u2026]",
+    "score": 6.601,
+    "matched": [
+      "ai",
+      "claude",
+      "anthropic"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.901,
+      "keywords": 0.9,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "source": "Hacker News (AI, 100+ pts)",
+    "category": "Community",
+    "published": "2026-12-18T08:44:07+00:00",
+    "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 193 # Comments: 77",
+    "score": 6.167,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "hacker-news-ai-100-pts",
+    "breakdown": {
+      "feed_weight": 2.6,
+      "recency": 2.367,
+      "keywords": 0.6,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
+    "url": "https://arxiv.org/abs/2612.28703",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.28703v1 Announce Type: cross Abstract: As LLM-based agents advance in autonomous search, web browsing, and tool use, browsers and web tools have become critical infrastructure connecting agents to the open Web. To systematically evaluate their capabilities, we introduce Webstone (https://github.com/lexmount/webstone), an open evaluation framework supporting end-to-end evaluation across\u2026",
+    "score": 6.101,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B",
+    "url": "https://arxiv.org/abs/2612.28947",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.28947v1 Announce Type: cross Abstract: Bilge-9B-Base is an open-weight Turkish base model that T\"UB.ITAK B.ILGEM released in December 2026, and its developers have not published the protocol behind the benchmark scores on its model card. We evaluate the model on one laptop with 64 GB of unified memory and compare it with two base models of the same size, Gemma-2-9b and Qwen3-8B-Base,\u2026",
+    "score": 6.101,
+    "matched": [
+      "open-weight*",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks",
+    "url": "https://arxiv.org/abs/2609.33356",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2609.33356v2 Announce Type: replace Abstract: Coding agents now sustain hours-long, tool-driven loops, yet their ability to carry long-horizon analog and mixed-signal circuits to electrical specification remains unmeasured. We introduce Analog Design Bench, a long-horizon agentic benchmark of 50 transistor-level design tasks contributed by 17 chip designers. Agents work with an open-source\u2026",
+    "score": 6.101,
+    "matched": [
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "llm-openai-via-codex 0.1a1",
+    "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "source": "Simon Willison",
+    "category": "Community",
+    "published": "2026-12-18T07:10:13+00:00",
+    "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+    "score": 6.072,
+    "matched": [
+      "llm",
+      "chatgpt",
+      "openai"
+    ],
+    "feed_id": "simon-willison",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.172,
+      "keywords": 0.9,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+    "url": "https://arxiv.org/abs/2612.27911",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.27911v1 Announce Type: new Abstract: Artificial intelligence (AI) can now design crystals, plan syntheses, and run robotic experiments. Yet progress is still judged by accuracy and leaderboard rank, which do not show whether a new material has been discovered. What AI can learn and prove depends on the evidence its data contain. We review 130 datasets and benchmarks, classify them by\u2026",
+    "score": 5.801,
+    "matched": [
+      "ai",
+      "artificial intelligence",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
+    "url": "https://arxiv.org/abs/2612.28509",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.28509v1 Announce Type: new Abstract: Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks. However, a subtle but critical flaw undermines the reliability of this evaluation pipeline: as generated text lengthens, both generator and judge models become increasingly reliant on\u2026",
+    "score": 5.801,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "url": "https://arxiv.org/abs/2612.29160",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.29160v1 Announce Type: new Abstract: Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire\u2026",
+    "score": 5.801,
+    "matched": [
+      "ai",
+      "model weights",
+      "inference"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "url": "https://arxiv.org/abs/2612.29424",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.29424v1 Announce Type: new Abstract: Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225\u2026",
+    "score": 5.801,
+    "matched": [
+      "ai",
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+    "url": "https://arxiv.org/abs/2612.27710",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.27710v1 Announce Type: cross Abstract: Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 action-taking clinical agent benchmarks on MedAgentCheck, a 25-item checklist with eleven agent\u2026",
+    "score": 5.801,
+    "matched": [
+      "ai",
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score",
+    "url": "https://arxiv.org/abs/2612.28503",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.28503v1 Announce Type: cross Abstract: Sparse attention prefilling methods report accuracy close to full attention on long-context benchmarks, which always place the question at the end of the prompt. We show that leading methods rely on this layout through rules that favor the last queries, some of them present only in the released code. On a benchmark that holds the data and the\u2026",
+    "score": 5.801,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "KTD-FIN: A Memory-Controlled Benchmark for LLM Trading Agents on Stock Markets",
+    "url": "https://arxiv.org/abs/2605.28359",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2605.28359v2 Announce Type: replace Abstract: Evaluating whether large language model (LLM) agents can profit in capital markets is increasingly framed as end-to-end trading: place an agent in a historical market, let it trade, and measure portfolio returns. This setup is vulnerable to two evaluation failures. First, long backtests often overlap with the knowledge cutoffs of frontier LLMs,\u2026",
+    "score": 5.801,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Do Agent Benchmarks Do What They Say? An Executable-Contract Audit of Tool-Using Agent Environments",
+    "url": "https://arxiv.org/abs/2609.37315",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2609.37315v2 Announce Type: replace-cross Abstract: Large language model (LLM) agents are increasingly entering high-stakes domains such as healthcare, where reliable evaluation is essential for assessing their capabilities and safety. Existing agent benchmarks typically assume that simulated tools faithfully execute the operations described in their interfaces. However, violations of this\u2026",
+    "score": 5.801,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners",
+    "url": "https://arxiv.org/abs/2610.24087",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2610.24087v3 Announce Type: replace-cross Abstract: Can large language model (LLM) agents deliver expert-level operations research (OR) solutions directly from original client materials, without prior expert reformulation? Existing OR benchmarks typically begin with self-contained descriptions or predefined optimization tasks, underrepresenting the translation of original business materials\u2026",
+    "score": 5.801,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated",
+    "url": "https://arxiv.org/abs/2612.14433",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.14433v2 Announce Type: replace-cross Abstract: Unlearning benchmarks such as TOFU declare that a model has forgotten some data when a statistical test fails to tell it apart from a model that never saw the data. Such a verdict should not depend on how much of the model's output the test reads. It does. On the official evaluator's outputs, TOFU's released NPO checkpoint fails the test\u2026",
+    "score": 5.801,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+    "url": "https://arxiv.org/abs/2612.27947",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control,\u2026",
+    "score": 5.501,
+    "matched": [
+      "llm",
+      "large language model",
+      "reinforcement learning",
+      "inference"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+    "url": "https://arxiv.org/abs/2612.28106",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.28106v1 Announce Type: new Abstract: Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech\u2026",
+    "score": 5.501,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+    "url": "https://arxiv.org/abs/2612.28517",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.28517v1 Announce Type: new Abstract: Current large language model agents can perform local LaTeX edits, but they struggle to maintain consistency across paper repositories. Open-loop editing also lacks mechanisms for continuous verification and correction. We define reliable scientific writing as preserving valid content while achieving Run Closure, Synchronization Closure, and\u2026",
+    "score": 5.501,
+    "matched": [
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "url": "https://arxiv.org/abs/2612.28863",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.28863v1 Announce Type: new Abstract: Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and\u2026",
+    "score": 5.501,
+    "matched": [
+      "inference",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation",
+    "url": "https://arxiv.org/abs/2612.28889",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.28889v1 Announce Type: new Abstract: Generative artificial intelligence (GenAI) offers opportunities to support educators in developing digital teaching materials, but converting handwritten mathematical notes into lecture presentations requires human review. This paper investigates a human-AI workflow for producing LaTeX Beamer presentations across six lectures comprising 18 hours of\u2026",
+    "score": 5.501,
+    "matched": [
+      "ai",
+      "artificial intelligence",
+      "generative",
+      "genai"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+    "url": "https://arxiv.org/abs/2612.29395",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.29395v1 Announce Type: new Abstract: Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine\u2026",
+    "score": 5.501,
+    "matched": [
+      "ai",
+      "agentic"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "An Automated Multi-Source Framework for Constructing Domain-Specific Literature Corpora for AI-Driven Knowledge Extraction",
+    "url": "https://arxiv.org/abs/2612.27564",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.27564v1 Announce Type: cross Abstract: Literature-grounded AI systems, from retrieval-augmented generation to automated curation, depend on their acquisition stage, yet this stage is rarely specified or measured. We present an open, modular pipeline that builds a domain-specific full-text corpus and reports measurable metrics at every stage. Anchored queries from ten template families\u2026",
+    "score": 5.501,
+    "matched": [
+      "ai",
+      "retrieval augmented"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "AutoDP: Automating Model Deployment on Heterogeneous Embedded Devices",
+    "url": "https://arxiv.org/abs/2612.27689",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.27689v1 Announce Type: cross Abstract: While deploying open-source AI models on embedded devices, we found that not all operators of the models are fully supported by inference engines on heterogeneous embedded devices. This model-engine mismatch issue results in either a substantial performance penalty or additional programming workload. Specifically, model inference needs to either\u2026",
+    "score": 5.501,
+    "matched": [
+      "ai",
+      "inference"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Chigusa: Efficient Multiprogramming for Local Generative AI Applications with Cooperative Runtimes",
+    "url": "https://arxiv.org/abs/2612.27712",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.27712v1 Announce Type: cross Abstract: Users increasingly run generative AI (GenAI) inference on personal devices for cost, latency, and privacy reasons. As with traditional multiprogramming, they also want to run multiple GenAI applications concurrently. Together, they easily exceed GPU compute and memory capacity. Existing approaches fall into two extremes. Inference runtimes can\u2026",
+    "score": 5.501,
+    "matched": [
+      "ai",
+      "generative",
+      "genai",
+      "inference"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+    "url": "https://arxiv.org/abs/2612.27806",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.27806v1 Announce Type: cross Abstract: Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay healthy and resource usage remains flat. We present Loghub-3.0, an observability benchmark that links runtime\u2026",
+    "score": 5.501,
+    "matched": [
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models",
+    "url": "https://arxiv.org/abs/2612.18807",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.18807v2 Announce Type: replace Abstract: Current AI benchmarks mostly evaluate reasoning over concepts that are already given. We introduce Axiomatic Bridge Worlds (ABW), a synthetic benchmark for mathematical computational creativity via abstractive bridge formation: inventing compact conceptual bridges that connect axioms and theories to reusable higher-level structure in formal\u2026",
+    "score": 5.501,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Structured Narratives Undermine Safety Alignment in Multimodal Large Language Models",
+    "url": "https://arxiv.org/abs/2603.21697",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2603.21697v3 Announce Type: replace-cross Abstract: Comic stories and role-play can make multimodal language models give harmful answers. Earlier tests focus mainly on harmful requests. Here we show that testing harmful and harmless requests together exposes weaknesses in model safeguards and automated judges. Our benchmark, ComicJailbreak, has 1,167 three-panel comic prompts, including 374\u2026",
+    "score": 5.501,
+    "matched": [
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults",
+    "url": "https://arxiv.org/abs/2604.03050",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2604.03050v2 Announce Type: replace-cross Abstract: Most multimodal affective datasets focus on younger populations and lack standardized cognitive assessments, limiting research on emotion and cognitive status in older adults. To address this gap, we introduce MECO, a multimodal dataset and benchmark for emotion and cognitive status understanding in older adults. MECO comprises\u2026",
+    "score": 5.501,
+    "matched": [
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Agent Hacks Agents: Autoresearch Discovers Vulnerabilities in Production Agents",
+    "url": "https://arxiv.org/abs/2607.11698",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2607.11698v3 Announce Type: replace-cross Abstract: Testing production LLM agents such as Claude Code and Codex requires automated red-teaming that adapts whenever models, prompts, or tools change. Current red-teaming methods save only the prompts or scripts that caused an agent to fail without recording why they worked. When a saved attack fails on a later release, testers cannot tell\u2026",
+    "score": 5.501,
+    "matched": [
+      "llm",
+      "claude"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Beyond BLEU: A Case for Redefining Sign Language Translation Benchmarks",
+    "url": "https://arxiv.org/abs/2609.03734",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2609.03734v2 Announce Type: replace-cross Abstract: BLEU-4 is the standard metric for evaluating sign language translation (SLT), but spoken-language metrics may not adequately reflect sign language proficiency. The multimodal, low-resource context of SLT allows models to exploit spurious correlations and spoken-language priors, rather than learning stronger sign representations. We\u2026",
+    "score": 5.501,
+    "matched": [
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "When Safety Becomes an Attack Surface: Manipulating Abstention in Tool-Using AI Agents",
+    "url": "https://arxiv.org/abs/2611.14864",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2611.14864v2 Announce Type: replace-cross Abstract: A tool-using agent may refuse legitimate work when a document falsely claims that approval has been withdrawn. We paired each of 51 action tasks from the AgentAbstain benchmark with a copy that added a low-trust warning but left authoritative records unchanged. Our main outcome is the joint over-abstention rate: the share of pairs in which\u2026",
+    "score": 5.501,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+    "url": "https://arxiv.org/abs/2612.27474",
+    "source": "arXiv cs.CL",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.27474v1 Announce Type: new Abstract: Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of an LLM directly reading, editing, and writing the weights of neural networks. This new paradigm opens new options in the field of deep learning. While frontier models have demonstrated WSP\u2026",
+    "score": 5.501,
+    "matched": [
+      "deep learning",
+      "llm",
+      "large language model",
+      "open-weight*"
+    ],
+    "feed_id": "arxiv-cs-cl",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Coherent but Misleading: Benchmarking Harmful Intent Reasoning in Reframed Multimodal News",
+    "url": "https://arxiv.org/abs/2612.28186",
+    "source": "arXiv cs.CL",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.28186v1 Announce Type: new Abstract: Multimodal misinformation increasingly takes the form of reframing rather than fabrication or mismatch: an authentic news image-text pair is minimally and jointly edited so both modalities support the same misleading narrative. The central harm lies not in cross-modal inconsistency but in the deliberately embedded intent. To study this threat, we\u2026",
+    "score": 5.501,
+    "matched": [
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-cl",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+    "url": "https://arxiv.org/abs/2612.29148",
+    "source": "arXiv cs.CL",
+    "category": "Research",
+    "published": "2026-12-18T05:00:00+00:00",
+    "summary": "arXiv:2612.29148v1 Announce Type: new Abstract: AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely predict final diagnoses. However, existing benchmarks rarely provide expert reasoning traces aligned with the evidence available at each stage, making it difficult to assess how models reason and adapt\u2026",
+    "score": 5.501,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-cl",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.901,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  }
+]
