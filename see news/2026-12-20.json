@@ -1,0 +1,246 @@
+[
+  {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-20T11:59:15+00:00",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [\u2026]",
+    "score": 6.243,
+    "matched": [
+      "ai",
+      "openai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.843,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "source": "Hacker News (AI, 100+ pts)",
+    "category": "Community",
+    "published": "2026-12-20T12:37:23+00:00",
+    "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 113 # Comments: 41",
+    "score": 5.823,
+    "matched": [
+      "anthropic"
+    ],
+    "feed_id": "hacker-news-ai-100-pts",
+    "breakdown": {
+      "feed_weight": 2.6,
+      "recency": 2.923,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "I Let OpenAI\u2019s Skydive Loose on My iPhone\u2014and I Could Barely Keep Up",
+    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-20T10:30:00+00:00",
+    "summary": "OpenAI\u2019s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It\u2019s scary fast and got me $20 off.",
+    "score": 5.357,
+    "matched": [
+      "openai"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.657,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-19T20:05:57+00:00",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "score": 4.457,
+    "matched": [
+      "ai",
+      "anthropic"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 0.857,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-19T20:43:28+00:00",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+    "score": 4.235,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 0.935,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Cancel Claude and Keep AI Research Open",
+    "url": "https://dumpclaude.com/",
+    "source": "Hacker News (AI, 100+ pts)",
+    "category": "Community",
+    "published": "2026-12-19T21:29:21+00:00",
+    "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 265 # Comments: 63",
+    "score": 4.231,
+    "matched": [
+      "ai",
+      "claude"
+    ],
+    "feed_id": "hacker-news-ai-100-pts",
+    "breakdown": {
+      "feed_weight": 2.6,
+      "recency": 1.031,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "source": "Simon Willison",
+    "category": "Community",
+    "published": "2026-12-19T23:56:01+00:00",
+    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube\u2026",
+    "score": 4.036,
+    "matched": [
+      "claude"
+    ],
+    "feed_id": "simon-willison",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 1.336,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Of course AI can\u2019t make GTA VI",
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-19T14:00:00+00:00",
+    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [\u2026]",
+    "score": 3.795,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 0.095,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Quoting Maciej Ceg\u0142owski",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "source": "Simon Willison",
+    "category": "Community",
+    "published": "2026-12-19T21:53:24+00:00",
+    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass\u2026",
+    "score": 3.781,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "simon-willison",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 1.081,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "The year AI got better, and the backlash got worse",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-19T15:00:00+00:00",
+    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [\u2026]",
+    "score": 3.32,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 0.22,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "source": "Hacker News (AI, 100+ pts)",
+    "category": "Community",
+    "published": "2026-12-19T13:39:22+00:00",
+    "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 339 # Comments: 216",
+    "score": 3.252,
+    "matched": [
+      "openai",
+      "anthropic"
+    ],
+    "feed_id": "hacker-news-ai-100-pts",
+    "breakdown": {
+      "feed_weight": 2.6,
+      "recency": 0.052,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "source": "Hacker News (AI, 100+ pts)",
+    "category": "Community",
+    "published": "2026-12-19T14:06:24+00:00",
+    "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2568 # Comments: 869",
+    "score": 3.008,
+    "matched": [
+      "anthropic"
+    ],
+    "feed_id": "hacker-news-ai-100-pts",
+    "breakdown": {
+      "feed_weight": 2.6,
+      "recency": 0.108,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  }
+]

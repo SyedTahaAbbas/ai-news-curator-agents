@@ -1,91 +1,75 @@
-# AI News Curator - Saturday, 19 December 2026
+# AI News Curator - Sunday, 20 December 2026
 
-*15 stories from the last 24 hours. Generated 2026-12-19 13:11 UTC.*
-
-## Labs & Releases
-
-### [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)
-`Google AI` · 18 Dec 16:00 UTC · score 4.551
-
-Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
+*12 stories from the last 24 hours. Generated 2026-12-20 13:14 UTC.*
 
 ## Industry & Press
 
-### [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026)
-`The Verge AI` · 19 Dec 13:00 UTC · score 6.076
+### [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
+`The Verge AI` · 20 Dec 11:59 UTC · score 6.243
 
-Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary \[…\]
+OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually \[…\]
 
-### [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
-`The Verge AI` · 18 Dec 23:04 UTC · score 5.834
+### [I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/)
+`Wired AI` · 20 Dec 10:30 UTC · score 5.357
 
-OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at \[…\]
+OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.
 
-### [The ‘Dune’ Universe Hates AI Weapons. We All Should](https://www.wired.com/story/dune-ai-weapons-warfare/)
-`Wired AI` · 19 Dec 11:00 UTC · score 5.426
+### [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+`TechCrunch AI` · 19 Dec 20:05 UTC · score 4.457
 
-Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.
+Anthropic said, "We expect this approach to be unpopular."
 
-### [Celebrities Aren’t the Worst Part of the Border Control Data Exposures](https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/)
-`Wired AI` · 19 Dec 13:00 UTC · score 5.376
+### [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+`TechCrunch AI` · 19 Dec 20:43 UTC · score 4.235
 
-Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.
+An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
 
-### [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
-`TechCrunch AI` · 18 Dec 22:19 UTC · score 5.042
+### [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
+`The Verge AI` · 19 Dec 14:00 UTC · score 3.795
 
-The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
+The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it \[…\]
 
-### [Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/)
-`Ars Technica AI` · 18 Dec 21:59 UTC · score 4.8
+### [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
+`The Verge AI` · 19 Dec 15:00 UTC · score 3.32
 
-Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”
+Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got \[…\]
 
-### [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
-`TechCrunch AI` · 18 Dec 23:43 UTC · score 4.616
+## Community
 
-Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
+### [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
+`Hacker News (AI, 100+ pts)` · 20 Dec 12:37 UTC · score 5.823
 
-### [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
-`TechCrunch AI` · 18 Dec 20:48 UTC · score 4.552
+Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 113 # Comments: 41
 
-Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.
+### [Cancel Claude and Keep AI Research Open](https://dumpclaude.com/)
+`Hacker News (AI, 100+ pts)` · 19 Dec 21:29 UTC · score 4.231
 
-### [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
-`The Verge AI` · 18 Dec 22:37 UTC · score 4.279
+Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 265 # Comments: 63
 
-Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" saying that the deals still need to be reported \[…\]
+### [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/)
+`Simon Willison` · 19 Dec 23:56 UTC · score 4.036
 
-### [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
-`TechCrunch AI` · 18 Dec 16:00 UTC · score 3.951
+How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube…
 
-This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
+### [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)
+`Simon Willison` · 19 Dec 21:53 UTC · score 3.781
 
-### [Anthropic wants to solve biology. It needs scientists’ help.](https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/)
-`Ars Technica AI` · 18 Dec 17:00 UTC · score 3.877
+There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass…
 
-A new program offers up to $100 million to pursue biology conjectures generated by Claude.
+### [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
+`Hacker News (AI, 100+ pts)` · 19 Dec 13:39 UTC · score 3.252
 
-### [Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/)
-`Ars Technica AI` · 18 Dec 16:33 UTC · score 3.521
+Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 339 # Comments: 216
 
-Gemini Helium outclasses Hydrogen while using fewer tokens.
+### [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
+`Hacker News (AI, 100+ pts)` · 19 Dec 14:06 UTC · score 3.008
 
-### [Drone swarm talks like dolphins to hide military comms while hunting subs](https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/)
-`Ars Technica AI` · 18 Dec 17:59 UTC · score 3.4
-
-Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.
-
-### [A Kill Switch for AI Chips Is a Security Nightmare](https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/)
-`Wired AI` · 18 Dec 16:00 UTC · score 3.351
-
-The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.
+See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2568 # Comments: 869
 
 ---
 
 <details><summary>Feeds that did not respond</summary>
 
-- **Hacker News (AI, 100+ pts)** - HTTP 502
 - **Import AI** - HTTP 403
 - **VentureBeat AI** - HTTP 429
 - **arXiv cs.AI** - no entries
@@ -94,9 +78,9 @@ The US government is considering a mandate that would brick AI chips if they cro
 - **r/LocalLLaMA** - HTTP 429
 - **r/MachineLearning** - HTTP 429
 - **r/artificial** - HTTP 429
-- ⚠️ VentureBeat AI has been unreachable for 104 days
-- ⚠️ r/artificial has been unreachable for 34 days
-- ⚠️ r/MachineLearning has been unreachable for 31 days
-- ⚠️ r/LocalLLaMA has been unreachable for 30 days
+- ⚠️ VentureBeat AI has been unreachable for 105 days
+- ⚠️ r/artificial has been unreachable for 35 days
+- ⚠️ r/MachineLearning has been unreachable for 32 days
+- ⚠️ r/LocalLLaMA has been unreachable for 31 days
 
 </details>
