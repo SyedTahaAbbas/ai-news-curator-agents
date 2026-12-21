@@ -1,0 +1,740 @@
+[
+  {
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-21T14:00:00+00:00",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "score": 7.247,
+    "matched": [
+      "ai",
+      "openai"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 2.647,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "OpenAI\u2019s AI agents were told to optimize chips. They tried to preserve their own existence.",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T16:42:11+00:00",
+    "summary": "OpenAI\u2019s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "score": 6.585,
+    "matched": [
+      "ai",
+      "openai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.985,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T14:52:36+00:00",
+    "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+    "score": 6.356,
+    "matched": [
+      "ai",
+      "agentic"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.756,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI. Researchers see some blind spots",
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T14:34:10+00:00",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+    "score": 6.318,
+    "matched": [
+      "ai",
+      "openai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.718,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-21T05:44:00+00:00",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "score": 6.214,
+    "matched": [
+      "gpt",
+      "openai"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.614,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-21T06:00:00+00:00",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "score": 5.947,
+    "matched": [
+      "gpt"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.647,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T15:00:00+00:00",
+    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel\u2019s show about big ideas and other problems. I\u2019m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [\u2026]",
+    "score": 5.872,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.772,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "When we look at AI all we see is ourselves",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T12:00:00+00:00",
+    "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [\u2026]",
+    "score": 5.797,
+    "matched": [
+      "ai",
+      "nvidia"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.397,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T14:00:00+00:00",
+    "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [\u2026]",
+    "score": 5.747,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.647,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+    "url": "https://arxiv.org/abs/2612.30989",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30989v1 Announce Type: new Abstract: Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet their evaluation often relies on MedQA-style benchmarks that assess LLM knowledge in non-interactive, standalone settings. This evaluation-deployment gap raises a question: does an LLM's standalone\u2026",
+    "score": 5.722,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "\u201cThe answer is no\u201d: What comes next after Americans voted against data centers?",
+    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+    "source": "Ars Technica AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T12:00:51+00:00",
+    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+    "score": 5.499,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "ars-technica-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.399,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+    "url": "https://arxiv.org/abs/2612.29821",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared one-year CRRA surplus benchmark, gpt-5.6-luna has a mean\u2026",
+    "score": 5.422,
+    "matched": [
+      "llm",
+      "gpt",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments",
+    "url": "https://arxiv.org/abs/2612.30753",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30753v1 Announce Type: new Abstract: In online Customer Service Automation, the evaluation of Large Language Models (LLMs)-based Agentic AI systems remains a critical challenge due to the lack of interactive environments that capture real-world stateful constraints. This paper presents an interactive evaluation platform built upon the $\\tau^2$-Bench Dual-Control Environment framework.\u2026",
+    "score": 5.422,
+    "matched": [
+      "ai",
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
+    "url": "https://arxiv.org/abs/2612.30897",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30897v1 Announce Type: new Abstract: Ultrasound examination is a sequential decision-making process: a sonographer interprets the evidence acquired so far, decides where to scan next, and stops once the evidence is sufficient. Previous work on ultrasound AI has largely overlooked this decision loop. In this work, we formulate ultrasound examination as a partially observable Markov\u2026",
+    "score": 5.422,
+    "matched": [
+      "ai",
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "JEPath: a world model for first-person navigation",
+    "url": "https://arxiv.org/abs/2612.29746",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.29746v1 Announce Type: cross Abstract: JEPA world models combined with test-time trajectory optimization have recently achieved strong results on tasks conditioned on a single goal image. However, most of these results assume fully observable environments, and their adaptation to first-person navigation raises specific challenges. In this study, we introduce PADoom, a benchmark built\u2026",
+    "score": 5.422,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+    "url": "https://arxiv.org/abs/2612.30271",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30271v1 Announce Type: cross Abstract: Generalist robot policies are increasingly capable of transferring learned skills across tasks and environments. Yet this raises a critical safety question: Can robot policies trained on safe tasks generalize to harmful capabilities without task-specific adaptation? We find that they can. We call this phenomenon capability-to-harm generalization,\u2026",
+    "score": 5.422,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows",
+    "url": "https://arxiv.org/abs/2612.30585",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30585v1 Announce Type: cross Abstract: Large language model multi-agent workflows increasingly use reinforcement learning to optimize specialized agents toward a shared system-level objective. This raises a fundamental question of what should be shared across agents and what should remain agent-specific. Existing parameter-sharing strategies either force multiple agents to update the\u2026",
+    "score": 5.422,
+    "matched": [
+      "llm",
+      "large language model",
+      "reinforcement learning"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Benchmarking LLMs for Predictive Applications in the Intensive Care Units",
+    "url": "https://arxiv.org/abs/2512.20520",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2512.20520v2 Announce Type: replace Abstract: With the advent of LLMs, various tasks across the natural language processing domain have been transformed. However, their application in predictive tasks remains less researched. This study compares large language models, including GatorTron-Base (trained on clinical data), Llama 8B, and Mistral 7B, against models like BioBERT, DocBERT,\u2026",
+    "score": 5.422,
+    "matched": [
+      "llama",
+      "mistral",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "MINT: Online Monitoring of Model Internals During Distributed LLM Training",
+    "url": "https://arxiv.org/abs/2612.29748",
+    "source": "arXiv cs.LG",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.29748v1 Announce Type: new Abstract: Pretraining a large language model takes weeks, yet operators still judge it by loss curves and occasional benchmarks that can miss a fault confined to a single layer or expert. Model internals carry much richer information, but monitoring them continuously requires moving large, sharded tensors off the GPU without slowing down training. We present\u2026",
+    "score": 5.422,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-lg",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Curriculum scheduled multi objective reinforcement learning with physical plausibility terms for structure based ligand design",
+    "url": "https://arxiv.org/abs/2612.30414",
+    "source": "arXiv cs.LG",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30414v1 Announce Type: new Abstract: Generative models for structure based drug design often propose molecules that score well on predicted affinity but carry strained torsions and high internal energy, and such geometry rarely survives experiment. The field answers this after the fact: benchmarks like PoseBusters and PoseCheck score poses so pipelines can filter out failures.\u2026",
+    "score": 5.422,
+    "matched": [
+      "generative",
+      "reinforcement learning",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-lg",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
+    "url": "https://arxiv.org/abs/2612.30091",
+    "source": "arXiv cs.CL",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30091v1 Announce Type: new Abstract: Conversational memory systems frequently retrieve conflicting reports of past states, yet standard benchmark replays conflate delivering relevant evidence with selecting the report that matches a question's temporal direction. On LongMemEval-S (470 questions), MemReranker-4B raises accepted answers from 287 to 323 over hybrid fusion under a fixed\u2026",
+    "score": 5.422,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-cl",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "\u2018Artificial\u2019 Roasts AI\u2019s Creators\u2014and Sends a Dark Warning About Its Dangers",
+    "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T12:00:00+00:00",
+    "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+    "score": 5.397,
+    "matched": [
+      "ai",
+      "openai"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.397,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T10:45:00+00:00",
+    "summary": "The Atlas 950 is China\u2019s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+    "score": 5.241,
+    "matched": [
+      "ai",
+      "nvidia"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.241,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+    "url": "https://arxiv.org/abs/2612.29823",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.29823v1 Announce Type: new Abstract: Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have\u2026",
+    "score": 5.122,
+    "matched": [
+      "ai",
+      "machine learning",
+      "large language model",
+      "agentic"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
+    "url": "https://arxiv.org/abs/2612.29901",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.29901v1 Announce Type: new Abstract: Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy\u2026",
+    "score": 5.122,
+    "matched": [
+      "artificial intelligence",
+      "llm",
+      "large language model",
+      "reinforcement learning"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+    "url": "https://arxiv.org/abs/2612.30162",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30162v1 Announce Type: new Abstract: Predicting how cells respond to genetic perturbations can guide experimental design and help prioritize interventions, a central goal of recent virtual-cell initiatives. Existing biological agent benchmarks either test wet-lab knowledge through text-based formats (multiple choice, gene lists, or free text) or grant full computational freedom on\u2026",
+    "score": 5.122,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+    "url": "https://arxiv.org/abs/2612.30616",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30616v1 Announce Type: new Abstract: We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LLM judge to compare them with agents' reports,\u2026",
+    "score": 5.122,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+    "url": "https://arxiv.org/abs/2612.31117",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.31117v1 Announce Type: new Abstract: Edge accelerators for ML/AI workloads are designed around trade-offs between peak performance, memory capacity and bandwidth, power, and cost, with vendor economics driven by volume rather than per-unit margin. Because deployed silicon cannot be refreshed on the cadence of model releases, gains must increasingly come from the algorithmic side:\u2026",
+    "score": 5.122,
+    "matched": [
+      "ai",
+      "inference"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+    "url": "https://arxiv.org/abs/2612.29452",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.29452v1 Announce Type: cross Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We\u2026",
+    "score": 5.122,
+    "matched": [
+      "gpt",
+      "open-weight*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+    "url": "https://arxiv.org/abs/2612.29610",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.29610v1 Announce Type: cross Abstract: Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees and comparatively few items. Modern LLM evaluation often reverses this regime, comparing a small number of models on hundreds or\u2026",
+    "score": 5.122,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models",
+    "url": "https://arxiv.org/abs/2612.29847",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.29847v1 Announce Type: cross Abstract: The emergence of real-time AI assistants such as OpenAI's Skydive has raised privacy concerns about what AI can infer from everyday audio and video. Social media has been flooded with demonstrations of AI reading handwriting from pen movements, recovering typed text from keystroke sounds, and guessing phone passcodes without seeing the screen. In\u2026",
+    "score": 5.122,
+    "matched": [
+      "ai",
+      "openai",
+      "multimodal",
+      "inference"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "RoLT: Robot Learning with Text",
+    "url": "https://arxiv.org/abs/2612.30082",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30082v1 Announce Type: cross Abstract: Language models achieve impressive general intelligence leveraging universal text supervisions and large scale training. However, direct robot learning with text is still considered sub-optimal. State-of-the-art (SOTA) relies on vision language action models (VLAs) with extra architectures/losses not compatible with standard vision language model\u2026",
+    "score": 5.122,
+    "matched": [],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.0,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+    "url": "https://arxiv.org/abs/2612.30413",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30413v1 Announce Type: cross Abstract: LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in the real clinics, patients arrive with an initial complaint, and clinicians ask questions to uncover key case\u2026",
+    "score": 5.122,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "RIGI-1: Hill-Climbing Medicine",
+    "url": "https://arxiv.org/abs/2612.30445",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30445v1 Announce Type: cross Abstract: We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B, and within 1.4 points of GPT-6.1 Sol, the highest-scoring model in our evaluation. RIGI-1 has the highest mean\u2026",
+    "score": 5.122,
+    "matched": [
+      "gpt",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+    "url": "https://arxiv.org/abs/2612.30583",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.30583v1 Announce Type: cross Abstract: Repository-level coding benchmarks and reinforcement learning (RL) datasets draw many tasks from pull requests where fixes touch only one or two functions because surrounding helper logic is already in place. As agents master these localized fixes, benchmarks lose discriminative power and within-group RL reward variance vanishes, while collecting\u2026",
+    "score": 5.122,
+    "matched": [
+      "reinforcement learning",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.522,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  }
+]
