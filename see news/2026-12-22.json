@@ -1,0 +1,754 @@
+[
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "category": "Labs & Releases",
+    "published": "2026-12-22T14:02:46+00:00",
+    "summary": "An early assessment of Google DeepMind\u2019s built-in security oversight agent.",
+    "score": 7.486,
+    "matched": [
+      "ai",
+      "deepmind"
+    ],
+    "feed_id": "google-deepmind",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 2.886,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Benchmarking System Dynamics AI Assistants: Cloud Versus Local LLMs on CLD Extraction and Discussion",
+    "url": "https://arxiv.org/abs/2604.18566",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2604.18566v3 Announce Type: replace Abstract: We present a systematic evaluation of large language model families -- spanning both proprietary cloud APIs and locally-hosted open-source models -- on two purpose-built benchmarks for System Dynamics AI assistance: the \\textbf{CLD Leaderboard} (53 tests, structured causal loop diagram extraction) and the \\textbf{Discussion Leaderboard}\u2026",
+    "score": 6.255,
+    "matched": [
+      "ai",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.9,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T13:33:18+00:00",
+    "summary": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut.",
+    "score": 6.125,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.825,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+    "url": "https://arxiv.org/abs/2612.31455",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures,\u2026",
+    "score": 5.955,
+    "matched": [
+      "ai",
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+    "url": "https://arxiv.org/abs/2612.31832",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31832v1 Announce Type: new Abstract: Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction\u2026",
+    "score": 5.955,
+    "matched": [
+      "llm",
+      "large language model",
+      "inference",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers",
+    "url": "https://arxiv.org/abs/2612.32598",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.32598v1 Announce Type: new Abstract: Frontier labs now report models that meet their own thresholds for AI self-improvement and for automated R&D in key domains, and post-training a model is one piece of such R&D. We present Surge-RSI (RSI: recursive self-improvement), in which an AI agent gets 12 hours and a metered $10,000 to post-train a released production model, Inkling 2 Small\u2026",
+    "score": 5.955,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+    "url": "https://arxiv.org/abs/2612.35114",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.35114v1 Announce Type: new Abstract: Recursive self-improving (RSI) agents learn from their own experience by updating either their model weights or, with the model frozen, the prompts, skills and code of their harness. Most harness-level methods keep an edit whenever it raises the benchmark mean, yet an edit learned from a few failures acts on every later input, so it can break\u2026",
+    "score": 5.955,
+    "matched": [
+      "model weights",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Big Model, Fixed GPUs: Multi-GPU LLM Inference That Fits, Runs Fast, and Stays Accurate",
+    "url": "https://arxiv.org/abs/2612.31723",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31723v1 Announce Type: cross Abstract: A team may need to run a large model on the GPUs it already has. Which settings help the model fit, reduce request time, and preserve answer quality? We study this question for Qwen3.5-122B-A10B on eight NVIDIA A100 40GB GPUs, using prompts of 32K to 256K tokens and the RULER benchmark. We compare six groups of settings, from how work is shared\u2026",
+    "score": 5.955,
+    "matched": [
+      "llm",
+      "nvidia",
+      "inference",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "MedBiasBench: Medical Question Benchmark for LLM Bias Estimation",
+    "url": "https://arxiv.org/abs/2612.32087",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.32087v1 Announce Type: cross Abstract: Large language models (LLMs) are rapidly integrated into clinical workflows, but biases inherited from their training data can lead to inequitable medical recommendations. Existing bias evaluations are model-specific or single-axis, and cannot automatically assess newly released LLMs. We introduce MedBiasBench, a medical benchmark for\u2026",
+    "score": 5.955,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "What is Missing from AI Post-Training AI: An Empirical Analysis",
+    "url": "https://arxiv.org/abs/2608.19072",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2608.19072v3 Announce Type: replace Abstract: Large language model (LLM) agents can now post-train an LLM end-to-end, raising the prospect of recursive self-improvement (RSI). Yet this progress is measured by aggregate benchmark scores, which cannot tell whether an agent executes a fixed plan well or strategically revises the plan when it fails. We separate these two capabilities:\u2026",
+    "score": 5.955,
+    "matched": [
+      "ai",
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Calibration is the Bottleneck: An Action-Class Diagnostic of Multi-Turn Tool-Calling",
+    "url": "https://arxiv.org/abs/2609.00949",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2609.00949v3 Announce Type: replace-cross Abstract: Multi-turn tool calling is a core evaluation scenario for large language model (LLM) agents. On public tool-calling benchmarks, open-weight models now approach or even surpass closed-source frontier models in aggregate accuracy. However, this metric averages over many different multi-turn situations and obscures whether progress is\u2026",
+    "score": 5.955,
+    "matched": [
+      "llm",
+      "large language model",
+      "open-weight*",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Can Token Backbones Read Fixed Affective Features?",
+    "url": "https://arxiv.org/abs/2612.20841",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.20841v2 Announce Type: replace-cross Abstract: Many affective-computing benchmarks provide fixed text, acoustic, and visual feature vectors produced upstream, then compare downstream readers of those released coordinates. This changes the question in experiments with large multimodal models (LMMs): without the native perception stack, is a pretrained token backbone doing multimodal\u2026",
+    "score": 5.955,
+    "matched": [
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Emergent Effective Physics Inside Frozen Neural World Models",
+    "url": "https://arxiv.org/abs/2612.25794",
+    "source": "arXiv cs.LG",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.25794v2 Announce Type: replace Abstract: If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? We embed blind LLM scientists inside frozen recurrent, Transformer, and diffusion world models, pairing an exact physical laboratory with pretrained Atari benchmarks. We show that a world model's engineering\u2026",
+    "score": 5.955,
+    "matched": [
+      "ai",
+      "llm",
+      "transformer*",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-lg",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 1.2,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T13:27:18+00:00",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [\u2026]",
+    "score": 5.912,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.812,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Meta Muses can now talk to each other",
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T10:41:22+00:00",
+    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [\u2026]",
+    "score": 5.867,
+    "matched": [],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.467,
+      "keywords": 0.0,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-22T00:00:00+00:00",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "score": 5.73,
+    "matched": [
+      "ai",
+      "openai"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 1.13,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "source": "MIT Technology Review AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T10:00:00+00:00",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated\u2026",
+    "score": 5.68,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "mit-technology-review-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 2.38,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+    "url": "https://arxiv.org/abs/2612.31562",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks often isolate these properties, rather than\u2026",
+    "score": 5.655,
+    "matched": [
+      "llm",
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+    "url": "https://arxiv.org/abs/2612.31743",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31743v1 Announce Type: new Abstract: The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preference alignment, it typically requires substantial\u2026",
+    "score": 5.655,
+    "matched": [
+      "ai",
+      "llm",
+      "large language model",
+      "reinforcement learning",
+      "rlhf",
+      "model weights"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 1.5,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "One-Step Paired Transport Is Regression: Bridge Matching and Boundary Supervision in Dense Inertial Odometry",
+    "url": "https://arxiv.org/abs/2612.34862",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34862v1 Announce Type: new Abstract: State-of-the-art learned inertial odometry has largely converged on window-level displacement regression in the benchmarks we evaluate: EqNIO returns one displacement per one-second IMU window, i.e., one estimate per second at 100 Hz, and estimators that keep the input rate are less accurate or sample iteratively. For deterministic paired bridges,\u2026",
+    "score": 5.655,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Beyond solution scores: formally verified mathematics from records of unsuccessful AI searches",
+    "url": "https://arxiv.org/abs/2612.35106",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.35106v1 Announce Type: new Abstract: Unsuccessful investigations can lead to important discoveries. Artificial intelligence (AI) now assists research across the sciences. Prominent studies and public benchmarks generally report whether AI met its goals but rarely report what else unsuccessful searches yielded. Here we show that such searches can yield rigorous mathematical discoveries\u2026",
+    "score": 5.655,
+    "matched": [
+      "ai",
+      "artificial intelligence",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+    "url": "https://arxiv.org/abs/2612.35346",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.35346v1 Announce Type: new Abstract: Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and training of dynamical models. This paper assesses the\u2026",
+    "score": 5.655,
+    "matched": [
+      "ai",
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Ideogram 4.0 Technical Details: Open model at the forefront of design",
+    "url": "https://arxiv.org/abs/2612.32393",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.32393v1 Announce Type: cross Abstract: We present Ideogram 4.0, our first open-weight foundation model: a 9.3B-parameter single-stream Diffusion Transformer (DiT) for text-to-image generation, trained from scratch. Text and image tokens share one self-attention sequence across 34 transformer layers. Two design choices distinguish it from peer open-weight releases. First, the text\u2026",
+    "score": 5.655,
+    "matched": [
+      "transformer*",
+      "foundation model",
+      "open-weight*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models",
+    "url": "https://arxiv.org/abs/2612.32939",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.32939v1 Announce Type: cross Abstract: Electroencephalography foundation models (EEG-FMs) promise to learn transferable neural representations from unlabeled corpora, yet whether self-supervised pretraining achieves this remains unclear. We audit frozen representations of five released EEG-FMs across five canonical brain--computer interface (BCI) benchmarks using linear probing,\u2026",
+    "score": 5.655,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "The Why Behind the Action: Unveiling Internal Drivers via Agentic Attribution",
+    "url": "https://arxiv.org/abs/2601.15075",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2601.15075v3 Announce Type: replace Abstract: Large Language Model (LLM)-based agents are widely used in real-world applications such as customer service, web navigation, and software engineering. As these systems become more autonomous and are deployed at scale, understanding why an agent takes a particular action becomes increasingly important for accountability and governance. However,\u2026",
+    "score": 5.655,
+    "matched": [
+      "llm",
+      "large language model",
+      "agentic"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Trustworthy Evaluation of Deployed LLM Agents: Closing the Loop from Measurement to Release",
+    "url": "https://arxiv.org/abs/2611.07051",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2611.07051v3 Announce Type: replace Abstract: Systems that pass validation still fail once deployed, and for LLM agents the gap opens twice: in the agent and in the judges that monitor it. We present closed-loop evaluation, a framework that treats post-deployment evaluation as measurement under biased raters and censored outcomes. It separates the acquisition of checkable observations from\u2026",
+    "score": 5.655,
+    "matched": [
+      "llm"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Fake News, Real Crashes: Information Injection Attacks on LLM Financial Trading Agents",
+    "url": "https://arxiv.org/abs/2610.26438",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2610.26438v2 Announce Type: replace-cross Abstract: Large language model (LLM) agents now trade real capital using news as evidence, yet they cannot reliably tell fabricated headlines from real news. Because they read the same feeds under near-identical policies, a single fabricated post can push them into the same trade at the same moment. We present a systematic attack benchmark for\u2026",
+    "score": 5.655,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "TABS: A Dual-Track Training Algorithm Benchmark Suite across Classical and Foundation Models",
+    "url": "https://arxiv.org/abs/2612.34407",
+    "source": "arXiv cs.LG",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34407v1 Announce Type: new Abstract: The choice of optimizer directly governs the convergence rate, compute cost, and final quality of deep neural networks, yet existing training benchmarks focus largely on small- to medium-scale GPU workloads. We introduce TABS (Training Algorithm Benchmark Suite), an open-source, 11-task dual-track benchmark spanning the Classical Model Track\u2026",
+    "score": 5.655,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-lg",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Anytime-Valid LLM Leaderboards via Benchmark-weighted and Block-Factorized $e$-Processes",
+    "url": "https://arxiv.org/abs/2609.32248",
+    "source": "arXiv cs.LG",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2609.32248v2 Announce Type: replace Abstract: Large language model (LLM) leaderboards compare model capabilities by ranking models according to their mean performance on fixed benchmarks. However, variability in evaluation outcomes across runs may produce unsupported claims of model superiority on the benchmark, a risk compounded by leaderboard updates. In this paper, we propose BB-EDGE\u2026",
+    "score": 5.655,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-lg",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Same Reward, Different Skills: When Multimodal RL Learns to Look",
+    "url": "https://arxiv.org/abs/2610.01908",
+    "source": "arXiv cs.LG",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2610.01908v3 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards (RLVR) improves vision-language benchmark scores even without visual information during training. With images at test, blind-trained models recover roughly half of the real-image gain at 3B and nearly four fifths at 7B. Prolonged real-image training can erode grounding while benchmark gains persist.\u2026",
+    "score": 5.655,
+    "matched": [
+      "multimodal",
+      "reinforcement learning",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-lg",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "An Evaluation of the Universal Brain Model on the EEG-FM-Compass Benchmark",
+    "url": "https://arxiv.org/abs/2612.20103",
+    "source": "arXiv cs.LG",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.20103v2 Announce Type: replace Abstract: The Universal Brain Model (UBM) was pretrained on brain recordings from five modalities. Its utility for electroencephalography (EEG) decoding depends on how well its representations transfer across acquisition systems, task paradigms, and calibration protocols. To our knowledge, this is the first independent systematic evaluation of UBM-Base\u2026",
+    "score": 5.655,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-lg",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.3,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-21T19:00:00+00:00",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [\u2026]",
+    "score": 5.405,
+    "matched": [
+      "ai",
+      "claude",
+      "anthropic"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 0.505,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+    "url": "https://arxiv.org/abs/2612.31632",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31632v1 Announce Type: new Abstract: We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, and then extend the comparison to portfolio sourcing with a shared internal foundation. Logged large-language-model (LLM) effort decompositions feed a\u2026",
+    "score": 5.355,
+    "matched": [
+      "ai",
+      "artificial intelligence",
+      "llm",
+      "large language model"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
+    "url": "https://arxiv.org/abs/2612.32428",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.32428v1 Announce Type: new Abstract: A shared AI memory can protect private records from unauthorized access yet fail to retrieve them for their owners. Aggregate retrieval accuracy can conceal this distinction. We introduce Cognoscenti, an open benchmark that evaluates shared AI memory directly from retrieved source events, without a language-model judge. Its four components measure\u2026",
+    "score": 5.355,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Rethinking Data Generation for Long-Horizon Tool Calling",
+    "url": "https://arxiv.org/abs/2612.32892",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.32892v1 Announce Type: new Abstract: Real-world tasks routinely require long sequences of tightly interdependent tool calls, yet existing benchmarks for evaluating agentic systems rarely reflect this complexity. While current benchmarks capture realistic multi-turn interactions and underspecified inputs, they focus on shallow execution trajectories with limited inter-function\u2026",
+    "score": 5.355,
+    "matched": [
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.755,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  }
+]
