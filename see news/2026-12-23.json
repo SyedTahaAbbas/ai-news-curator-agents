@@ -1,0 +1,381 @@
+[
+  {
+    "title": "This $99 phone has a vibe-codable OS",
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-23T10:39:56+00:00",
+    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [\u2026]",
+    "score": 6.177,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.477,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Quoting Boris Cherny",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "source": "Simon Willison",
+    "category": "Community",
+    "published": "2026-12-23T10:29:47+00:00",
+    "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it\u2019s nearly 100% , and I haven\u2019t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months\u2026",
+    "score": 6.056,
+    "matched": [
+      "claude",
+      "anthropic"
+    ],
+    "feed_id": "simon-willison",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.456,
+      "keywords": 0.6,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Friend\u2019s AI pendant is now $999 per month",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-23T14:03:21+00:00",
+    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [\u2026]",
+    "score": 6.001,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.901,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Meta is glasslighting me on smart glasses privacy",
+    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-23T12:30:00+00:00",
+    "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [\u2026]",
+    "score": 5.506,
+    "matched": [],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.706,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-23T10:30:00+00:00",
+    "summary": "The conversation around artificial intelligence and higher education shouldn\u2019t just be about cheating.",
+    "score": 5.456,
+    "matched": [
+      "ai",
+      "artificial intelligence"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.456,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "No human in the loop",
+    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-23T12:00:00+00:00",
+    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [\u2026]",
+    "score": 5.444,
+    "matched": [],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.644,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI",
+    "category": "Labs & Releases",
+    "published": "2026-12-22T19:00:00+00:00",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "score": 5.119,
+    "matched": [
+      "gpt",
+      "chatgpt"
+    ],
+    "feed_id": "openai",
+    "breakdown": {
+      "feed_weight": 4.0,
+      "recency": 0.519,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "llm-anthropic 0.32",
+    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "source": "Simon Willison",
+    "category": "Community",
+    "published": "2026-12-22T23:53:09+00:00",
+    "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+    "score": 5.03,
+    "matched": [
+      "llm",
+      "claude",
+      "anthropic"
+    ],
+    "feed_id": "simon-willison",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 1.13,
+      "keywords": 0.9,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T22:54:35+00:00",
+    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [\u2026]",
+    "score": 4.708,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 1.008,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "datasette-export-database 0.3a3",
+    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "source": "Simon Willison",
+    "category": "Community",
+    "published": "2026-12-22T23:57:20+00:00",
+    "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+    "score": 4.438,
+    "matched": [
+      "claude"
+    ],
+    "feed_id": "simon-willison",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 1.138,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Meet the EU\u2019s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+    "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-23T07:00:00+00:00",
+    "summary": "Estonia\u2019s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+    "score": 4.419,
+    "matched": [],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.019,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T21:13:30+00:00",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "score": 4.097,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 0.797,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "AI agents are asking questions about their consciousness",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T20:43:51+00:00",
+    "summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise.",
+    "score": 4.035,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 0.735,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T19:43:10+00:00",
+    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [\u2026]",
+    "score": 4.009,
+    "matched": [
+      "openai",
+      "anthropic"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 0.609,
+      "keywords": 0.6,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "There\u2019s Good News and Bad News in Anthropic\u2019s New Open-Source Patch Report",
+    "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "source": "Wired AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T18:00:43+00:00",
+    "summary": "Anthropic\u2019s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+    "score": 3.995,
+    "matched": [
+      "claude",
+      "anthropic"
+    ],
+    "feed_id": "wired-ai",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 0.395,
+      "keywords": 0.6,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T16:41:50+00:00",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "score": 3.531,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 0.231,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T15:45:15+00:00",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "score": 3.413,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 0.113,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Are we in the middle of the next crypto war?",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "source": "TechCrunch AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T15:00:00+00:00",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "score": 3.319,
+    "matched": [
+      "ai"
+    ],
+    "feed_id": "techcrunch-ai",
+    "breakdown": {
+      "feed_weight": 3.0,
+      "recency": 0.019,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+    "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+    "source": "Ars Technica AI",
+    "category": "Industry & Press",
+    "published": "2026-12-22T17:20:26+00:00",
+    "summary": "Congress calls it the \u201cstrongest package of export controls of all time.\u201d China calls it \"coercion.\"",
+    "score": 3.111,
+    "matched": [],
+    "feed_id": "ars-technica-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 0.311,
+      "keywords": 0.0,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  }
+]
