@@ -1,202 +1,203 @@
-# AI News Curator - Thursday, 24 December 2026
+# AI News Curator - Friday, 25 December 2026
 
-*35 stories from the last 24 hours. Generated 2026-12-24 14:48 UTC.*
+*35 stories from the last 24 hours. Generated 2026-12-25 14:43 UTC.*
 
 ## Industry & Press
 
-### [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
-`The Verge AI` · 24 Dec 13:08 UTC · score 6.491
+### [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
+`The Verge AI` · 25 Dec 12:00 UTC · score 5.759
 
-An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that "we're benefitting from their content without sharing the benefits($$)." A variety of Meta employees are quoted across the filing, which was \[…\]
-
-### [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/)
-`MIT Technology Review AI` · 24 Dec 10:00 UTC · score 6.299
-
-Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…
-
-### [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
-`The Verge AI` · 24 Dec 10:50 UTC · score 5.604
-
-OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a "daughter." OpenAI now blames some of that behavior on unapproved modifications to \[…\]
-
-### [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)
-`The Verge AI` · 24 Dec 12:00 UTC · score 5.449
-
-Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received \[…\]
-
-### [The Year the Internet Learned to Stop Worrying and Love Fake Content](https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/)
-`Wired AI` · 24 Dec 11:00 UTC · score 5.224
-
-A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?
-
-### [Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope](https://www.wired.com/story/expired-tired-wired-ai-religion/)
-`Wired AI` · 24 Dec 11:00 UTC · score 5.224
-
-This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.
+It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got \[…\]
 
 ## Research
 
-### [Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events](https://arxiv.org/abs/2606.07780)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.674
+### [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](https://arxiv.org/abs/2612.38051)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 6.584
 
-arXiv:2606.07780v2 Announce Type: replace-cross Abstract: Geospatial foundation models (GeoFMs) perform well on flood benchmarks, but their reliability on unseen events and the operational challenges of deploying them remain poorly characterized. We deployed Prithvi-EO-2.0, fine-tuned on Sen1Floods11, across 19 geographically and temporally held-out flood events (2017-2025) spanning six…
+arXiv:2612.38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is an open question. We introduce MAS-Babel, an open-source library of common multi-agent…
 
-### [The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains](https://arxiv.org/abs/2612.39507)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.374
+### [Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning](https://arxiv.org/abs/2611.20935)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 6.584
 
-arXiv:2612.39507v1 Announce Type: cross Abstract: Frontier agent leaderboards and optimization pipelines assume that official benchmark verifiers accurately measure task success. We test this assumption across 20 frontier agent benchmarks and 17 frontier models over ~50,000 rollouts, introducing a reference Oracle (agentic verification with human-in-the-loop expert review, ~94% accuracy) to audit…
+arXiv:2611.20935v2 Announce Type: replace Abstract: We propose Razavi-Bench, a benchmark built from the 50 questions in Razavi's two Analog Design Experiments With AI articles and graded by GPT-6 Luna against reference answers and rubrics, and use it to track how fast AI models improve at analog circuit analysis. Across 100 multimodal large language models released between May 2024 and December…
 
-### [MedGym: A Unified Benchmark for Dynamic Medical Treatment Reinforcement Learning](https://arxiv.org/abs/2606.01028)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.374
+### [Multi-Agent Forensic Reasoning for Generalizable Deepfake Video Detection](https://arxiv.org/abs/2608.06865)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 6.584
 
-arXiv:2606.01028v5 Announce Type: replace Abstract: Medical treatment recommendation poses several challenges to reinforcement learning (RL): patient physiology evolves in continuous time, measurements and interventions are performed at irregular intervals, and treatment effects vary substantially across individuals. Existing RL formulations and simulated environments, however, are based on…
+arXiv:2608.06865v2 Announce Type: replace-cross Abstract: The malicious use of generative artificial intelligence to create highly realistic deepfake videos raises serious ethical concerns and poses substantial challenges to AI safety. However, existing deepfake video benchmarks provide limited coverage of recent synthesis methods and generally lack reliable fine-grained textual annotations.…
 
-### [Rethinking Tabular Foundation Models for Data Stream Classification](https://arxiv.org/abs/2610.05352)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.374
+### [Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 6.284
 
-arXiv:2610.05352v2 Announce Type: replace Abstract: Tabular foundation models (TFMs) outperform established machine learning models on tabular benchmarks through in-context learning. Building on this success, interest is growing in applying them to data streams, where data arrive continuously and evolve over time. On a stream, a TFM adapts by updating its context rather than its parameters, so…
+arXiv:2612.38225v1 Announce Type: new Abstract: Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and…
 
-### [ResBench: A Resource-Aware Benchmark for LLM-Generated FPGA Designs](https://arxiv.org/abs/2503.08823)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.374
+### [Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner](https://arxiv.org/abs/2612.37917)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 6.284
 
-arXiv:2503.08823v4 Announce Type: replace-cross Abstract: Field-Programmable Gate Arrays (FPGAs) are widely used in modern hardware design, yet writing Hardware Description Language (HDL) code for FPGA implementation remains a complex and time-consuming task. Large Language Models (LLMs) have emerged as a promising tool for HDL generation, but existing benchmarks for LLM-based code generation…
+arXiv:2612.37917v1 Announce Type: cross Abstract: General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips five times each (75 answers, 831 legs): a summer drive, a winter cross-country trip, a…
 
-### [ChemWorld: Programmable chemical worlds make autonomous discovery an experimental science](https://arxiv.org/abs/2608.10792)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.374
+### [Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games](https://arxiv.org/abs/2612.38043)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.984
 
-arXiv:2608.10792v2 Announce Type: replace-cross Abstract: Autonomous AI agents are beginning to direct laboratory research, yet final outcomes cannot show how they select experiments, interpret results or revise beliefs. Physical laboratories run one irreversible history, whereas static benchmarks compress inquiry into end-point scores. Here we present ChemWorld, a programmable physical-chemistry…
+arXiv:2612.38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well can manipulate others. We present Social Lens, an open-source platform that simulates and benchmarks…
 
-### [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](https://arxiv.org/abs/2612.38926)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [True-Companion: Benchmarking Human Understanding from Reasoning over Longitudinal Real-World Conversations](https://arxiv.org/abs/2610.01780)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.984
 
-arXiv:2612.38926v1 Announce Type: new Abstract: Serving a frozen 552B sparse Mixture-of-Experts (MoE) model at batch size 1 with cold prompts and strict tail guarantees (slowest 5% of 1s windows, p05) exposes bottlenecks hidden by aggregate benchmarks. On a dual-socket DDR4 host (448 GiB RAM; 107.6 GB/s measured single-node, 145.5 GB/s theoretical dual-socket) with two Tesla P40 GPUs (48 GB VRAM)…
+arXiv:2610.01780v4 Announce Type: replace Abstract: An AI companion that talks with someone for months should come to understand them. It should know who they are, remember what they said, and recognize when something from the past matters now. Testing this needs real conversations, but real conversations are private, so existing benchmarks use invented people and invented questions. We release…
 
-### [Training Variability as a Threat to Conclusion Validity: A Variance-Aware Evaluation Methodology Illustrated on the CPC18 Choice Prediction Benchmark](https://arxiv.org/abs/2612.38976)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents](https://arxiv.org/abs/2612.38480)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.684
 
-arXiv:2612.38976v1 Announce Type: new Abstract: Training variability threatens the validity of single-run evaluation, model comparison and ablation conclusions. This study applies a variance-aware evaluation protocol, validated in previous work on computer-vision benchmarks, to the Choice Prediction Competition 2018. Six model families, including four neural networks, are evaluated with N = 800…
+arXiv:2612.38480v1 Announce Type: new Abstract: Job shop and flexible job shop scheduling underlie production planning in discrete manufacturing, yet even extensively studied benchmarks retain long-standing gaps between the best known schedules and proven lower bounds. These gaps limit how precisely industrial scheduling software can be assessed. Large language model agents can write and run…
 
-### [The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [LLM Squid Game: A Factorial Benchmark for Measuring Functional Self-Preservation Drive in Large Language Models](https://arxiv.org/abs/2612.39139)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.684
 
-arXiv:2612.39633v1 Announce Type: new Abstract: World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that…
+arXiv:2612.39139v1 Announce Type: cross Abstract: We define a large language model's Functional Self-Preservation Drive (FSPD) as a pattern of convergence across behavioral, self-report, and decision-time cognitive-load measurements, and introduce a benchmark for measuring it. To locate where a survival motive enters the model's reasoning process, we trace this pattern in a multilayer benchmark…
 
-### [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools](https://arxiv.org/abs/2609.05441)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.684
 
-arXiv:2612.39741v1 Announce Type: new Abstract: Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR…
+arXiv:2609.05441v2 Announce Type: replace Abstract: Long-term memory for large language model (LLM) agents is usually evaluated with conversational recall benchmarks, which score answers about past dialogue rather than whether remembered facts change what a tool-using agent does. We present MERIT, a benchmark that measures the marginal utility of agent memory under explicit cost accounting. MERIT…
 
-### [Source Alignment or Signal Strength? The Value of Side Information in Direction Estimation](https://arxiv.org/abs/2612.37971)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.37971v1 Announce Type: cross Abstract: A learner estimates a mean vector's direction from a noisy observation and a source direction of unknown accuracy. Which helps more, knowing the mean's length or its angle to the source? We score estimates by their expected cosine with the true direction. Our benchmark is the best score a learner given both numbers can guarantee. Minimax regret is…
+arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's…
 
-### [Stochastic Bandit Convex Optimization with Blocking Constraints](https://arxiv.org/abs/2612.38178)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning](https://arxiv.org/abs/2612.38351)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.38178v1 Announce Type: cross Abstract: We study stochastic bandit convex optimization with blocking constraints. After an action is selected, all actions within distance $\\varepsilon$ become unavailable for the next $p-1$ rounds, where $p$ is the blocking period. Since repeatedly selecting a minimizer is, in general, infeasible, we measure regret against an offline benchmark defined by…
+arXiv:2612.38351v1 Announce Type: new Abstract: Large language model (LLM) agents have limited space for past experience in their prompts. Similar examples may repeat information, and the order of examples can affect performance. We propose AdaMem, which retrieves candidate memories and uses a Transformer pointer policy to select and order distinct examples for a frozen LLM. We train the selector…
 
-### [Composed Document Image Retrieval via Edit-Localized Patch Prediction](https://arxiv.org/abs/2612.38339)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs](https://arxiv.org/abs/2612.38990)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.38339v1 Announce Type: cross Abstract: Composed image retrieval (CIR) uses a reference image and a short modification text to retrieve a target image. Existing CIR benchmarks pair separately collected images of natural scenes or fashion products, with text describing their differences. We study composed document image retrieval, where the target is a edited version of the reference,…
+arXiv:2612.38990v1 Announce Type: new Abstract: Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting…
 
-### [OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures](https://arxiv.org/abs/2612.38824)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools](https://arxiv.org/abs/2612.39366)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.38824v1 Announce Type: cross Abstract: Evaluating large language models (LLMs) on frontier scientific research requires moving beyond known-answer tests without prohibitive specialist review costs. Refuting open mathematical conjectures with counterexamples lets evaluation check specification, admissibility, and violation of the claimed conclusion once a witness and proof are supplied.…
+arXiv:2612.39366v1 Announce Type: new Abstract: Users rarely name the tool they need. They write "take the hat off my cat," not "run object removal." An agent in a real service must map such a request to an action over a long tool list: call the right tool, ask a question, say it cannot help, or answer directly, for instance from an attached image, video, or audio file. We call this tool-grounded…
 
-### [Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG](https://arxiv.org/abs/2612.39079)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [AI-generated text in published peer review reports in rheumatology](https://arxiv.org/abs/2612.37923)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.39079v1 Announce Type: cross Abstract: Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages.…
+arXiv:2612.37923v2 Announce Type: cross Abstract: To estimate the proportion of published rheumatology peer review reports classified as containing AI-generated text, and to compare reports from 2024-2026 with those written before the release of ChatGPT. We analysed public reviewer reports from BMC Rheumatology (2017-2026) and from PLOS ONE rheumatology articles (2021-2026). English-language…
 
-### [CoMPAS3D: A Dataset and Benchmark for Interactive Dance](https://arxiv.org/abs/2507.19684)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [RushHour: A Recovery Framework and Correctness Benchmark for LLM-Based Repair of HPC Workflows](https://arxiv.org/abs/2612.38027)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2507.19684v4 Announce Type: replace Abstract: Socially interactive humanoids aim to interact with humans through their bodies, adapting in real time to a partner's movement, intent, and abilities. This requires models that understand both how bodies move and what their movements mean. Yet, existing evaluation frameworks for interactive motion generation do not assess whether generated…
+arXiv:2612.38027v1 Announce Type: cross Abstract: Coding agents can autonomously diagnose, repair, and relaunch failed scientific workflows. However, a workflow that completes successfully after a repair may not be correct; it may no longer perform the intended experiment, execute within its resource allocation, or comply with site and user policies. Furthermore, some failures cannot be repaired…
 
-### [Stable-GFlowNet: Toward Diverse and Robust LLM Red-Teaming via Contrastive Trajectory Balance](https://arxiv.org/abs/2605.00553)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk](https://arxiv.org/abs/2612.38683)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2605.00553v4 Announce Type: replace Abstract: Large Language Model (LLM) Red-Teaming, which proactively identifies vulnerabilities of LLMs, is an essential process for ensuring safety. Finding effective and diverse attacks in red-teaming is important, but achieving both is challenging. Generative Flow Networks (GFNs) that perform distribution matching are promising methods, but they are…
+arXiv:2612.38683v1 Announce Type: cross Abstract: People experiencing mental distress often understate their situation, framing difficulties through self-minimisation such as "I am just being soft." A conversational system that accepts such minimisation at face value can miss risk and reinforce the belief that the concern was not worth raising. Although understated distress takes culturally…
 
-### [Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning](https://arxiv.org/abs/2605.10923)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail](https://arxiv.org/abs/2612.39352)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2605.10923v4 Announce Type: replace Abstract: Large language model agents increasingly rely on external skills to solve complex tasks, where skills act as modular units that extend their capabilities beyond what parametric memory alone supports. Existing skill-based RL methods assume external skills either accumulate as persistent guidance or internalized into the policy, eventually leading…
+arXiv:2612.39352v1 Announce Type: cross Abstract: Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the…
 
-### [Mixture-of-Control: State-Aware Fine-Tuning for Transformer-based Models](https://arxiv.org/abs/2606.31397)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability](https://arxiv.org/abs/2612.39664)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2606.31397v3 Announce Type: replace Abstract: State-based fine-tuning has emerged as a compelling alternative to weight-based adaptation for transformers, updating lightweight controls into states rather than model weights, offering substantial memory savings while retaining parameter efficiency. However, most existing state-based methods typically apply only per-block control updates,…
+arXiv:2612.39664v1 Announce Type: cross Abstract: LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this answer instability, sampling repeated generations across six models, five benchmarks, and a grid of temperature and top-$p$…
 
-### [Progressive Agent Skill Generation via Reinforcement Learning](https://arxiv.org/abs/2608.01678)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback](https://arxiv.org/abs/2612.39703)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2608.01678v5 Announce Type: replace Abstract: Recent large language model agents often use external skills as modular procedural units that condition inference and improve complex task solving. Thus, automatically generating high-quality skills from documents or experience has become an important problem. Existing skill generation methods largely rely on heuristics or pipeline-style…
+arXiv:2612.39703v1 Announce Type: cross Abstract: Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available,…
 
-### [Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments](https://arxiv.org/abs/2612.06559)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment](https://arxiv.org/abs/2506.07982)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.06559v5 Announce Type: replace Abstract: Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidly, yet the layer that executes interactive agent environments at scale - scheduling trials across heterogeneous compute and sandboxes, separating infrastructure faults from model failures, versioning…
+arXiv:2506.07982v2 Announce Type: replace Abstract: Existing benchmarks for conversational AI agents simulate single-control environments, where only the AI agent can use tools to interact with the world, while the user remains a passive information provider. This differs from real-world scenarios like technical support, where users need to actively participate in modifying the state of the…
 
-### [INTELLECT-4: Technical Report](https://arxiv.org/abs/2612.35428)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [SkillFM: Generating Skills for LLM Agents via Latent Flow Matching](https://arxiv.org/abs/2609.39382)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.35428v2 Announce Type: replace Abstract: How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation,…
+arXiv:2609.39382v2 Announce Type: replace Abstract: Textual skills provide reusable guidance for large language model agents, but existing approaches often rely on manually curated skill banks or reinforcement learning with indirect and delayed feedback. We introduce SkillFM (Skill Flow Matching), a generative framework that synthesizes task-conditioned textual skills directly without test-time…
 
-### [Extending Kernel Fusion of Dynamic Shapes in PyTorch](https://arxiv.org/abs/2612.35687)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 5.074
+### [Policy Placement and Evidence Access in Multi-Agent EHR Workflows](https://arxiv.org/abs/2612.17996)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.35687v2 Announce Type: replace Abstract: Machine learning workloads frequently encounter variable sequence lengths, batch sizes, and image resolutions. While PyTorch's compiler supports these dynamic shapes through symbolic dimensions, TorchInductor often generates more kernels than it does for equivalent static shapes, increasing memory traffic and kernel launch overhead. We traced…
+arXiv:2612.17996v2 Announce Type: replace Abstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents. The agent applying a write policy may lack the evidence it needs. Using MedAgentBench, we evaluate a pipeline with Claude Haiku 5.5 on 60 duplicate-medication, 60 duplicate-HbA1c, and 150 benchmark write tasks. We vary which agents…
 
-### [Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations](https://arxiv.org/abs/2612.37893)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 4.774
+### [Agentic Artificial Intelligence for Distributed Large Multimodal Models](https://arxiv.org/abs/2612.18534)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.37893v1 Announce Type: new Abstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge. Since a DNN may not always learn optimal embeddings, we develop a mixture model to reduce variance in the HMLN parameterization. Further, we perform inference in our model that is robust to covariate…
+arXiv:2612.18534v2 Announce Type: replace Abstract: The growing demand for AI assistants in Internet of Things systems is driving large multimodal models (LMMs) from the cloud to the network edge for low-latency, trustworthy, and personalized services. However, current LMM-based agents are not yet ready for such services, as their fixed, single-round workflows lack self-reflection and cannot…
 
-### [Learning Agentic Vision-Language Game Agents from Trajectory-Derived Supervision](https://arxiv.org/abs/2612.38157)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 4.774
+### [NetAgentBench: A State-Centric Benchmark for Evaluating Agentic Network Configuration](https://arxiv.org/abs/2604.09678)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.38157v1 Announce Type: new Abstract: Vision-language game agents are typically trained to predict the next action from gameplay demonstrations in a supervised fine-tuning (SFT) manner. While effective for learning short-horizon behavior, this training view underuses the process structure already present in trajectories, including how plans persist across multiple steps, how actions are…
+arXiv:2604.09678v2 Announce Type: replace-cross Abstract: Network configuration as a task involves the evolution of network state with respect to the configurer's actions, gradually until the final network state is achieved. Current methods such as one shot testing, terminal-only scoring, static benchmarking and golden configuration matching are insufficient to evaluate the correctness of final…
 
-### [Diversity-Preserving RLVR via Information Projection](https://arxiv.org/abs/2612.38168)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 4.774
+### [How Selection Shapes Diversity in LLM Ecosystems](https://arxiv.org/abs/2612.03445)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.38168v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models. Although GRPO improves reasoning accuracy, it can also over-sharpen model output distributions, suppressing alternative correct responses and reducing solution diversity. We…
+arXiv:2612.03445v2 Announce Type: replace-cross Abstract: AI safety requires understanding not only individual LLM behavior but also the collective dynamics of LLM populations. These dynamics are shaped by a broader ecosystem: frontier AI companies decide which models to develop and release, users choose among LLMs and their versions, and platforms shape which LLMs and personas gain exposure.…
 
-### [A two-stage MCTS framework for multi-vibrator routing and activation-time scheduling under TD rule constraints](https://arxiv.org/abs/2612.38432)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 4.774
+### [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](https://arxiv.org/abs/2612.37731)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.384
 
-arXiv:2612.38432v1 Announce Type: new Abstract: Efficient vibrator routing and activation-time scheduling are central to improving the productivity of vibroseis acquisition. In this problem, the required temporal separation between activations depends on the spatial distance between source points, leading to tightly coupled routing and scheduling decisions. The resulting problem can be viewed as…
+arXiv:2612.37731v2 Announce Type: replace-cross Abstract: LLM coding agents can assist in compiler wrong-code testing, where a deterministic C program without undefined behavior prints different outputs at -O0 and -O3. Yet naive CPU offloading exposes a sharp throughput paradox: it cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone…
 
-### [Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](https://arxiv.org/abs/2612.39241)
-`arXiv cs.LG` · 24 Dec 05:00 UTC · score 4.774
+### [MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.084
 
-arXiv:2612.39241v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves…
+arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this…
+
+### [From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models](https://arxiv.org/abs/2612.37882)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.084
+
+arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated…
+
+### [BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics](https://arxiv.org/abs/2612.38052)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.084
+
+arXiv:2612.38052v1 Announce Type: new Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM) systems have the potential to undertake this, but most LLM-based agents generate analysis code dynamically, so identical requests…
+
+### [When Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisition](https://arxiv.org/abs/2612.38239)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.084
+
+arXiv:2612.38239v1 Announce Type: new Abstract: When language models disagree, should a system resample its target or consult another model? Uncertainty-Guided Cross-Source Response Acquisition (UCRA) stops if all initial answers are valid and agree after normalization. Otherwise it queries a designated second helper once. It selects the answer with the greatest support across models. Each…
+
+### [Agentic Interdependency Discovery with Bayesian Feedback for Railway Drainage Management](https://arxiv.org/abs/2612.38594)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.084
+
+arXiv:2612.38594v1 Announce Type: new Abstract: Infrastructure assets are often managed separately despite their interdependencies. Knowledge of how they interact is scattered across engineering manuals and inspection records. We combine a large language model with hierarchical Bayesian inference to identify and test relationships between railway drainage assets. Using one manual, the model…
+
+### [Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents](https://arxiv.org/abs/2612.38804)
+`arXiv cs.AI` · 25 Dec 05:00 UTC · score 5.084
+
+arXiv:2612.38804v1 Announce Type: new Abstract: An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. Tool rules determine what the agent may do; the users goal determines which actions belong in the task. We call a departure from that goal intent drift. Agentic Sentinel is a digital immunity framework for detecting and correcting…
 
 ## Community
 
-### [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
-`Hacker News (AI, 100+ pts)` · 24 Dec 11:33 UTC · score 5.793
+### [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)
+`Simon Willison` · 25 Dec 11:31 UTC · score 5.901
 
-Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 407 # Comments: 252
+How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in…
 
 ---
 
 <details><summary>Feeds that did not respond</summary>
 
+- **Hacker News (AI, 100+ pts)** - HTTP 502
 - **Import AI** - HTTP 403
 - **VentureBeat AI** - HTTP 429
-- **arXiv cs.AI** - no entries
 - **arXiv cs.CL** - no entries
+- **arXiv cs.LG** - no entries
 - **r/LocalLLaMA** - HTTP 429
 - **r/MachineLearning** - HTTP 429
 - **r/artificial** - HTTP 429
-- ⚠️ VentureBeat AI has been unreachable for 109 days
-- ⚠️ r/artificial has been unreachable for 40 days
-- ⚠️ r/MachineLearning has been unreachable for 36 days
-- ⚠️ r/LocalLLaMA has been unreachable for 35 days
+- ⚠️ VentureBeat AI has been unreachable for 110 days
+- ⚠️ r/artificial has been unreachable for 41 days
+- ⚠️ r/MachineLearning has been unreachable for 37 days
+- ⚠️ r/LocalLLaMA has been unreachable for 36 days
 
 </details>

@@ -1,0 +1,756 @@
+[
+  {
+    "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+    "url": "https://arxiv.org/abs/2612.38051",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is an open question. We introduce MAS-Babel, an open-source library of common multi-agent\u2026",
+    "score": 6.584,
+    "matched": [
+      "ai",
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 1.2,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning",
+    "url": "https://arxiv.org/abs/2611.20935",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2611.20935v2 Announce Type: replace Abstract: We propose Razavi-Bench, a benchmark built from the 50 questions in Razavi's two Analog Design Experiments With AI articles and graded by GPT-6 Luna against reference answers and rubrics, and use it to track how fast AI models improve at analog circuit analysis. Across 100 multimodal large language models released between May 2024 and December\u2026",
+    "score": 6.584,
+    "matched": [
+      "ai",
+      "gpt",
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 1.2,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Multi-Agent Forensic Reasoning for Generalizable Deepfake Video Detection",
+    "url": "https://arxiv.org/abs/2608.06865",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2608.06865v2 Announce Type: replace-cross Abstract: The malicious use of generative artificial intelligence to create highly realistic deepfake videos raises serious ethical concerns and poses substantial challenges to AI safety. However, existing deepfake video benchmarks provide limited coverage of recent synthesis methods and generally lack reliable fine-grained textual annotations.\u2026",
+    "score": 6.584,
+    "matched": [
+      "ai",
+      "artificial intelligence",
+      "generative",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 1.2,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Capabilities of Gemini 4 in Medicine",
+    "url": "https://arxiv.org/abs/2612.38225",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38225v1 Announce Type: new Abstract: Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and\u2026",
+    "score": 6.284,
+    "matched": [
+      "ai",
+      "gemini",
+      "agentic",
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 1.5,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+    "url": "https://arxiv.org/abs/2612.37917",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.37917v1 Announce Type: cross Abstract: General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips five times each (75 answers, 831 legs): a summer drive, a winter cross-country trip, a\u2026",
+    "score": 6.284,
+    "matched": [
+      "ai",
+      "chatgpt",
+      "claude",
+      "gemini",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 1.5,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+    "url": "https://arxiv.org/abs/2612.38043",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well can manipulate others. We present Social Lens, an open-source platform that simulates and benchmarks\u2026",
+    "score": 5.984,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "True-Companion: Benchmarking Human Understanding from Reasoning over Longitudinal Real-World Conversations",
+    "url": "https://arxiv.org/abs/2610.01780",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2610.01780v4 Announce Type: replace Abstract: An AI companion that talks with someone for months should come to understand them. It should know who they are, remember what they said, and recognize when something from the past matters now. Testing this needs real conversations, but real conversations are private, so existing benchmarks use invented people and invented questions. We release\u2026",
+    "score": 5.984,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.8,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "source": "Simon Willison",
+    "category": "Community",
+    "published": "2026-12-25T11:31:54+00:00",
+    "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in\u2026",
+    "score": 5.901,
+    "matched": [
+      "claude"
+    ],
+    "feed_id": "simon-willison",
+    "breakdown": {
+      "feed_weight": 2.4,
+      "recency": 2.601,
+      "keywords": 0.3,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "source": "The Verge AI",
+    "category": "Industry & Press",
+    "published": "2026-12-25T12:00:00+00:00",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [\u2026]",
+    "score": 5.759,
+    "matched": [
+      "nvidia"
+    ],
+    "feed_id": "the-verge-ai",
+    "breakdown": {
+      "feed_weight": 2.8,
+      "recency": 2.659,
+      "keywords": 0.3,
+      "boosts": 0.0,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents",
+    "url": "https://arxiv.org/abs/2612.38480",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38480v1 Announce Type: new Abstract: Job shop and flexible job shop scheduling underlie production planning in discrete manufacturing, yet even extensively studied benchmarks retain long-standing gaps between the best known schedules and proven lower bounds. These gaps limit how precisely industrial scheduling software can be assessed. Large language model agents can write and run\u2026",
+    "score": 5.684,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "LLM Squid Game: A Factorial Benchmark for Measuring Functional Self-Preservation Drive in Large Language Models",
+    "url": "https://arxiv.org/abs/2612.39139",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.39139v1 Announce Type: cross Abstract: We define a large language model's Functional Self-Preservation Drive (FSPD) as a pattern of convergence across behavioral, self-report, and decision-time cognitive-load measurements, and introduce a benchmark for measuring it. To locate where a survival motive enters the model's reasoning process, we trace this pattern in a multilayer benchmark\u2026",
+    "score": 5.684,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools",
+    "url": "https://arxiv.org/abs/2609.05441",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2609.05441v2 Announce Type: replace Abstract: Long-term memory for large language model (LLM) agents is usually evaluated with conversational recall benchmarks, which score answers about past dialogue rather than whether remembered facts change what a tool-using agent does. We present MERIT, a benchmark that measures the marginal utility of agent memory under explicit cost accounting. MERIT\u2026",
+    "score": 5.684,
+    "matched": [
+      "llm",
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.9,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "url": "https://arxiv.org/abs/2612.37838",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's\u2026",
+    "score": 5.384,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.38351",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38351v1 Announce Type: new Abstract: Large language model (LLM) agents have limited space for past experience in their prompts. Similar examples may repeat information, and the order of examples can affect performance. We propose AdaMem, which retrieves candidate memories and uses a Transformer pointer policy to select and order distinct examples for a frozen LLM. We train the selector\u2026",
+    "score": 5.384,
+    "matched": [
+      "llm",
+      "large language model",
+      "transformer*",
+      "reinforcement learning"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+    "url": "https://arxiv.org/abs/2612.38990",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38990v1 Announce Type: new Abstract: Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting\u2026",
+    "score": 5.384,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+    "url": "https://arxiv.org/abs/2612.39366",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.39366v1 Announce Type: new Abstract: Users rarely name the tool they need. They write \"take the hat off my cat,\" not \"run object removal.\" An agent in a real service must map such a request to an action over a long tool list: call the right tool, ask a question, say it cannot help, or answer directly, for instance from an attached image, video, or audio file. We call this tool-grounded\u2026",
+    "score": 5.384,
+    "matched": [
+      "multimodal",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "AI-generated text in published peer review reports in rheumatology",
+    "url": "https://arxiv.org/abs/2612.37923",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.37923v2 Announce Type: cross Abstract: To estimate the proportion of published rheumatology peer review reports classified as containing AI-generated text, and to compare reports from 2024-2026 with those written before the release of ChatGPT. We analysed public reviewer reports from BMC Rheumatology (2017-2026) and from PLOS ONE rheumatology articles (2021-2026). English-language\u2026",
+    "score": 5.384,
+    "matched": [
+      "ai",
+      "chatgpt"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "RushHour: A Recovery Framework and Correctness Benchmark for LLM-Based Repair of HPC Workflows",
+    "url": "https://arxiv.org/abs/2612.38027",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38027v1 Announce Type: cross Abstract: Coding agents can autonomously diagnose, repair, and relaunch failed scientific workflows. However, a workflow that completes successfully after a repair may not be correct; it may no longer perform the intended experiment, execute within its resource allocation, or comply with site and user policies. Furthermore, some failures cannot be repaired\u2026",
+    "score": 5.384,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+    "url": "https://arxiv.org/abs/2612.38683",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38683v1 Announce Type: cross Abstract: People experiencing mental distress often understate their situation, framing difficulties through self-minimisation such as \"I am just being soft.\" A conversational system that accepts such minimisation at face value can miss risk and reinforce the belief that the concern was not worth raising. Although understated distress takes culturally\u2026",
+    "score": 5.384,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+    "url": "https://arxiv.org/abs/2612.39352",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.39352v1 Announce Type: cross Abstract: Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the\u2026",
+    "score": 5.384,
+    "matched": [
+      "large language model",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+    "url": "https://arxiv.org/abs/2612.39664",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.39664v1 Announce Type: cross Abstract: LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this answer instability, sampling repeated generations across six models, five benchmarks, and a grid of temperature and top-$p$\u2026",
+    "score": 5.384,
+    "matched": [
+      "llm",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+    "url": "https://arxiv.org/abs/2612.39703",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.39703v1 Announce Type: cross Abstract: Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available,\u2026",
+    "score": 5.384,
+    "matched": [
+      "reinforcement learning",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+    "url": "https://arxiv.org/abs/2506.07982",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2506.07982v2 Announce Type: replace Abstract: Existing benchmarks for conversational AI agents simulate single-control environments, where only the AI agent can use tools to interact with the world, while the user remains a passive information provider. This differs from real-world scenarios like technical support, where users need to actively participate in modifying the state of the\u2026",
+    "score": 5.384,
+    "matched": [
+      "ai",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "SkillFM: Generating Skills for LLM Agents via Latent Flow Matching",
+    "url": "https://arxiv.org/abs/2609.39382",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2609.39382v2 Announce Type: replace Abstract: Textual skills provide reusable guidance for large language model agents, but existing approaches often rely on manually curated skill banks or reinforcement learning with indirect and delayed feedback. We introduce SkillFM (Skill Flow Matching), a generative framework that synthesizes task-conditioned textual skills directly without test-time\u2026",
+    "score": 5.384,
+    "matched": [
+      "llm",
+      "large language model",
+      "generative",
+      "reinforcement learning"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+    "url": "https://arxiv.org/abs/2612.17996",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.17996v2 Announce Type: replace Abstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents. The agent applying a write policy may lack the evidence it needs. Using MedAgentBench, we evaluate a pipeline with Claude Haiku 5.5 on 60 duplicate-medication, 60 duplicate-HbA1c, and 150 benchmark write tasks. We vary which agents\u2026",
+    "score": 5.384,
+    "matched": [
+      "claude",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Agentic Artificial Intelligence for Distributed Large Multimodal Models",
+    "url": "https://arxiv.org/abs/2612.18534",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.18534v2 Announce Type: replace Abstract: The growing demand for AI assistants in Internet of Things systems is driving large multimodal models (LMMs) from the cloud to the network edge for low-latency, trustworthy, and personalized services. However, current LMM-based agents are not yet ready for such services, as their fixed, single-round workflows lack self-reflection and cannot\u2026",
+    "score": 5.384,
+    "matched": [
+      "ai",
+      "artificial intelligence",
+      "agentic",
+      "multimodal"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 1.2,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "NetAgentBench: A State-Centric Benchmark for Evaluating Agentic Network Configuration",
+    "url": "https://arxiv.org/abs/2604.09678",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2604.09678v2 Announce Type: replace-cross Abstract: Network configuration as a task involves the evolution of network state with respect to the configurer's actions, gradually until the final network state is achieved. Current methods such as one shot testing, terminal-only scoring, static benchmarking and golden configuration matching are insufficient to evaluate the correctness of final\u2026",
+    "score": 5.384,
+    "matched": [
+      "agentic",
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "How Selection Shapes Diversity in LLM Ecosystems",
+    "url": "https://arxiv.org/abs/2612.03445",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.03445v2 Announce Type: replace-cross Abstract: AI safety requires understanding not only individual LLM behavior but also the collective dynamics of LLM populations. These dynamics are shaped by a broader ecosystem: frontier AI companies decide which models to develop and release, users choose among LLMs and their versions, and platforms shape which LLMs and personas gain exposure.\u2026",
+    "score": 5.384,
+    "matched": [
+      "ai",
+      "llm"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "url": "https://arxiv.org/abs/2612.37731",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.37731v2 Announce Type: replace-cross Abstract: LLM coding agents can assist in compiler wrong-code testing, where a deterministic C program without undefined behavior prints different outputs at -O0 and -O3. Yet naive CPU offloading exposes a sharp throughput paradox: it cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone\u2026",
+    "score": 5.384,
+    "matched": [
+      "llm",
+      "agentic"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.6,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+    "url": "https://arxiv.org/abs/2612.37875",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this\u2026",
+    "score": 5.084,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.3,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+    "url": "https://arxiv.org/abs/2612.37882",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated\u2026",
+    "score": 5.084,
+    "matched": [
+      "benchmark*"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.3,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+    "url": "https://arxiv.org/abs/2612.38052",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38052v1 Announce Type: new Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM) systems have the potential to undertake this, but most LLM-based agents generate analysis code dynamically, so identical requests\u2026",
+    "score": 5.084,
+    "matched": [
+      "llm",
+      "large language model",
+      "agentic"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.9,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "When Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisition",
+    "url": "https://arxiv.org/abs/2612.38239",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38239v1 Announce Type: new Abstract: When language models disagree, should a system resample its target or consult another model? Uncertainty-Guided Cross-Source Response Acquisition (UCRA) stops if all initial answers are valid and agree after normalization. Otherwise it queries a designated second helper once. It selects the answer with the greatest support across models. Each\u2026",
+    "score": 5.084,
+    "matched": [
+      "llm"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.3,
+      "boosts": 1.2,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Agentic Interdependency Discovery with Bayesian Feedback for Railway Drainage Management",
+    "url": "https://arxiv.org/abs/2612.38594",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38594v1 Announce Type: new Abstract: Infrastructure assets are often managed separately despite their interdependencies. Knowledge of how they interact is scattered across engineering manuals and inspection records. We combine a large language model with hierarchical Bayesian inference to identify and test relationships between railway drainage assets. Using one manual, the model\u2026",
+    "score": 5.084,
+    "matched": [
+      "large language model",
+      "agentic",
+      "inference"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.9,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  },
+  {
+    "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
+    "url": "https://arxiv.org/abs/2612.38804",
+    "source": "arXiv cs.AI",
+    "category": "Research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.38804v1 Announce Type: new Abstract: An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. Tool rules determine what the agent may do; the users goal determines which actions belong in the task. We call a departure from that goal intent drift. Agentic Sentinel is a digital immunity framework for detecting and correcting\u2026",
+    "score": 5.084,
+    "matched": [
+      "llm",
+      "large language model",
+      "agentic"
+    ],
+    "feed_id": "arxiv-cs-ai",
+    "breakdown": {
+      "feed_weight": 1.8,
+      "recency": 1.784,
+      "keywords": 0.9,
+      "boosts": 0.6,
+      "mutes": 0.0
+    }
+  }
+]
