@@ -1,65 +1,67 @@
-# AI News Curator - Sunday, 27 December 2026
+# AI News Curator - Monday, 28 December 2026
 
-*10 stories from the last 24 hours. Generated 2026-12-27 14:28 UTC.*
+*10 stories from the last 24 hours. Generated 2026-12-28 17:42 UTC.*
+
+## Labs & Releases
+
+### [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)
+`Google AI` · 28 Dec 16:00 UTC · score 6.387
+
+Animation with varying color backgrounds and "2027". Instead of the 0 there are different products, one at a time, and a Google search bar over each product
 
 ## Industry & Press
 
-### [It’s Official. I’m a Widget Guy Now](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)
-`Wired AI` · 27 Dec 10:30 UTC · score 5.502
+### [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
+`The Verge AI` · 28 Dec 15:13 UTC · score 5.789
 
-After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.
+President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is "misguided" and will do "serious damage to our relationship with China." \[…\]
 
-### [Vibe Printing Is the Future of Manufacturing](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)
-`Wired AI` · 27 Dec 11:00 UTC · score 5.265
+### [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
+`Ars Technica AI` · 28 Dec 13:00 UTC · score 5.513
 
-Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.
+The good, the bad, and the hype of AI's role in today's security regimens.
 
-### [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
-`TechCrunch AI` · 26 Dec 21:30 UTC · score 4.178
+### [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
+`The Verge AI` · 28 Dec 13:00 UTC · score 5.512
 
-vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
+I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near \[…\]
 
-### [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
-`TechCrunch AI` · 26 Dec 18:25 UTC · score 3.792
+### [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026)
+`The Verge AI` · 28 Dec 12:30 UTC · score 5.449
 
-While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
+AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. \[…\]
 
-## Community
+### [The AI race to where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win)
+`The Verge AI` · 28 Dec 12:00 UTC · score 5.387
 
-### [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)
-`Simon Willison` · 27 Dec 11:54 UTC · score 5.377
+Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development \[…\]
 
-Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned…
+### [Math Drama Is Officially the Sexiest Drama](https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/)
+`Wired AI` · 28 Dec 11:00 UTC · score 4.862
 
-### [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
-`Hacker News (AI, 100+ pts)` · 27 Dec 09:16 UTC · score 5.25
+In 2026, AI came for the mathematicians, raising the question: Is anyone safe?
 
-Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 242 # Comments: 164
+### [The Most Dangerous People on the Internet in 2026](https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/)
+`Wired AI` · 28 Dec 10:00 UTC · score 4.737
 
-### [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models)
-`Hacker News (AI, 100+ pts)` · 26 Dec 23:38 UTC · score 4.045
+From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.
 
-Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 129 # Comments: 68
+### [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+`TechCrunch AI` · 27 Dec 19:32 UTC · score 3.829
 
-### [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
-`Hacker News (AI, 100+ pts)` · 26 Dec 15:20 UTC · score 3.307
+It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
 
-Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 262 # Comments: 146
+### [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+`TechCrunch AI` · 27 Dec 22:15 UTC · score 3.568
 
-### [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)
-`Hacker News (AI, 100+ pts)` · 26 Dec 17:23 UTC · score 3.265
-
-Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 197 # Comments: 303
-
-### [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
-`Hacker News (AI, 100+ pts)` · 26 Dec 16:19 UTC · score 3.13
-
-Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1100 # Comments: 435
+A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
 
 ---
 
 <details><summary>Feeds that did not respond</summary>
 
+- **Hacker News (AI, 100+ pts)** - HTTP 502
+- **Import AI** - HTTP 403
 - **VentureBeat AI** - HTTP 429
 - **arXiv cs.AI** - no entries
 - **arXiv cs.CL** - no entries
@@ -67,9 +69,9 @@ Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments 
 - **r/LocalLLaMA** - HTTP 429
 - **r/MachineLearning** - HTTP 429
 - **r/artificial** - HTTP 429
-- ⚠️ VentureBeat AI has been unreachable for 112 days
-- ⚠️ r/artificial has been unreachable for 43 days
-- ⚠️ r/MachineLearning has been unreachable for 39 days
-- ⚠️ r/LocalLLaMA has been unreachable for 38 days
+- ⚠️ VentureBeat AI has been unreachable for 113 days
+- ⚠️ r/artificial has been unreachable for 44 days
+- ⚠️ r/MachineLearning has been unreachable for 41 days
+- ⚠️ r/LocalLLaMA has been unreachable for 40 days
 
 </details>
