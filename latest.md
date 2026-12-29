@@ -1,60 +1,53 @@
-# AI News Curator - Monday, 28 December 2026
+# AI News Curator - Tuesday, 29 December 2026
 
-*10 stories from the last 24 hours. Generated 2026-12-28 17:42 UTC.*
-
-## Labs & Releases
-
-### [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)
-`Google AI` · 28 Dec 16:00 UTC · score 6.387
-
-Animation with varying color backgrounds and "2027". Instead of the 0 there are different products, one at a time, and a Google search bar over each product
+*9 stories from the last 24 hours. Generated 2026-12-29 15:44 UTC.*
 
 ## Industry & Press
 
-### [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
-`The Verge AI` · 28 Dec 15:13 UTC · score 5.789
+### [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers)
+`The Verge AI` · 29 Dec 13:00 UTC · score 6.357
 
-President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is "misguided" and will do "serious damage to our relationship with China." \[…\]
+Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech \[…\]
 
-### [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
-`Ars Technica AI` · 28 Dec 13:00 UTC · score 5.513
+### [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)
+`The Verge AI` · 29 Dec 13:57 UTC · score 5.876
 
-The good, the bad, and the hype of AI's role in today's security regimens.
+Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it \[…\]
 
-### [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
-`The Verge AI` · 28 Dec 13:00 UTC · score 5.512
+### [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
+`The Verge AI` · 29 Dec 11:11 UTC · score 5.831
 
-I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near \[…\]
+Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as "spyware." The undisclosed "Umber Finch" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and \[…\]
 
-### [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026)
-`The Verge AI` · 28 Dec 12:30 UTC · score 5.449
+### [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)
+`The Verge AI` · 29 Dec 13:00 UTC · score 5.757
 
-AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. \[…\]
+Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the \[…\]
 
-### [The AI race to where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win)
-`The Verge AI` · 28 Dec 12:00 UTC · score 5.387
+### [Get Ready for AI in Your Brain](https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/)
+`Wired AI` · 29 Dec 11:00 UTC · score 5.407
 
-Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development \[…\]
+AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.
 
-### [Math Drama Is Officially the Sexiest Drama](https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/)
-`Wired AI` · 28 Dec 11:00 UTC · score 4.862
+### [The Worst Hacks of 2026](https://www.wired.com/story/the-worst-hacks-of-2026/)
+`Wired AI` · 29 Dec 10:00 UTC · score 4.982
 
-In 2026, AI came for the mathematicians, raising the question: Is anyone safe?
+Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.
 
-### [The Most Dangerous People on the Internet in 2026](https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/)
-`Wired AI` · 28 Dec 10:00 UTC · score 4.737
+### [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
+`TechCrunch AI` · 28 Dec 20:33 UTC · score 4.501
 
-From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.
+As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
 
-### [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
-`TechCrunch AI` · 27 Dec 19:32 UTC · score 3.829
+### [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
+`TechCrunch AI` · 28 Dec 22:30 UTC · score 4.146
 
-It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
+AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.
 
-### [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
-`TechCrunch AI` · 27 Dec 22:15 UTC · score 3.568
+### [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+`TechCrunch AI` · 28 Dec 21:27 UTC · score 4.014
 
-A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
+Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
 
 ---
 
@@ -69,8 +62,8 @@ A message sent on behalf of President Donald Trump reportedly warned congression
 - **r/LocalLLaMA** - HTTP 429
 - **r/MachineLearning** - HTTP 429
 - **r/artificial** - HTTP 429
-- ⚠️ VentureBeat AI has been unreachable for 113 days
-- ⚠️ r/artificial has been unreachable for 44 days
+- ⚠️ VentureBeat AI has been unreachable for 114 days
+- ⚠️ r/artificial has been unreachable for 45 days
 - ⚠️ r/MachineLearning has been unreachable for 41 days
 - ⚠️ r/LocalLLaMA has been unreachable for 40 days
 
